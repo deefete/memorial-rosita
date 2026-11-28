@@ -135,10 +135,10 @@
   "source": "cuadros/photo_2026-11-23_19-42-06.jpg",
   "part": null,
   "box": [
-   45,
-   20,
-   935,
-   1270
+   56,
+   35,
+   892,
+   1268
   ],
   "manual": true
  },
@@ -157,10 +157,10 @@
   "source": "cuadros/photo_2026-11-23_19-42-08.jpg",
   "part": null,
   "box": [
-   40,
-   25,
-   1245,
-   900
+   54,
+   36,
+   1231,
+   905
   ],
   "manual": true
  },
@@ -168,12 +168,12 @@
   "source": "cuadros/photo_2026-11-23_19-42-08 (2).jpg",
   "part": null,
   "box": [
-   6,
-   97,
-   954,
-   1273
+   48,
+   85,
+   888,
+   1232
   ],
-  "manual": false
+  "manual": true
  },
  "142": {
   "source": "cuadros/photo_2026-11-23_19-42-08 (3).jpg",
@@ -190,12 +190,12 @@
   "source": "cuadros/photo_2026-11-23_19-42-08 (4).jpg",
   "part": null,
   "box": [
-   6,
-   8,
-   947,
-   1272
+   80,
+   85,
+   865,
+   1257
   ],
-  "manual": false
+  "manual": true
  },
  "144": {
   "source": "cuadros/photo_2026-11-23_19-42-09.jpg",
@@ -212,12 +212,12 @@
   "source": "cuadros/photo_2026-11-23_19-42-09 (2).jpg",
   "part": null,
   "box": [
-   38,
-   41,
-   1232,
-   898
+   52,
+   51,
+   1218,
+   888
   ],
-  "manual": false
+  "manual": true
  },
  "146": {
   "source": "cuadros/photo_2026-11-23_19-42-09 (3).jpg",
@@ -300,33 +300,33 @@
   "source": "cuadros/photo_2026-11-23_19-42-10 (5).jpg",
   "part": null,
   "box": [
-   51,
-   74,
-   1219,
-   888
+   65,
+   84,
+   1205,
+   877
   ],
-  "manual": false
+  "manual": true
  },
  "154": {
   "source": "cuadros/photo_2026-11-23_19-42-11.jpg",
   "part": null,
   "box": [
-   33,
-   48,
-   911,
-   1239
+   160,
+   85,
+   765,
+   1100
   ],
-  "manual": false
+  "manual": true
  },
  "155": {
   "source": "cuadros/photo_2026-11-23_19-42-11 (2).jpg",
   "part": null,
   "box": [
-   44,
-   61,
-   891,
-   1224
+   35,
+   101,
+   880,
+   1205
   ],
-  "manual": false
+  "manual": true
  }
 }
