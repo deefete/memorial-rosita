@@ -13,8 +13,14 @@
  .card .id{font-weight:700;padding:6px 10px 0}
  .layer{padding:4px 10px;display:flex;flex-wrap:wrap;gap:4px}
  .chip{border:1px solid #bbb;border-radius:99px;padding:2px 9px;background:#fafafa;cursor:pointer;font-size:12px;user-select:none}
- .chip.on{background:#2b2622;color:#fff;border-color:#2b2622}
- .chip.auto.on{background:#6b5b4d}
+ /* one hue per level: subject = blue, color = amber, presentation = green */
+ .chip.subject{--h:#2f5d8a;--t:#e8f0f8}
+ .chip.color{--h:#b36b00;--t:#fbf0dc}
+ .chip.presentation{--h:#2e7d4f;--t:#e4f3ea}
+ .chip{border-color:var(--h);background:var(--t);color:var(--h)}
+ .chip.on{background:var(--h);color:#fff}
+ .key{display:inline-flex;align-items:center;gap:4px;font-size:12px}
+ .key i{width:12px;height:12px;border-radius:99px;display:inline-block}
  .legend{color:#666;font-size:12px}
 </style></head><body>
 <header>
@@ -23,6 +29,7 @@
  <label><input type="checkbox" id="chg"> only changed</label>
  <button id="exp">Download tags_reviewed.json</button>
  <button id="reset">Reset all to draft</button>
+ <span class="key"><i style="background:#2f5d8a"></i>subject</span><span class="key"><i style="background:#b36b00"></i>color</span><span class="key"><i style="background:#2e7d4f"></i>presentation</span>
  <span id="stat" class="legend"></span>
  <span class="legend">Click chips to toggle. Orange card = differs from draft. Autosaved in this browser.</span>
 </header>
@@ -52,7 +59,7 @@
     const d=document.createElement('div');d.className='layer';
     for(const t of l.tags){
      const b=document.createElement('span');
-     b.className='chip'+(cur.includes(t.code)?' on':'')+(l.code!=='subject'?' auto':'');
+     b.className='chip '+l.code+(cur.includes(t.code)?' on':'');
      b.textContent=t.code;b.title=t.description.es+' / '+t.description.en;
      b.onclick=()=>{
       const s=new Set(state[p.id]);
