@@ -51,6 +51,32 @@ h1 { margin: 0; font-weight: 400; font-size: clamp(2rem, 4.5vw, 3rem); line-heig
 .gallery-head h2 { margin: 0; font-weight: 400; font-size: 1.6rem; }
 .count { margin: 0; font: .85rem var(--sans); color: var(--muted); }
 
+/* filters: one hue per level (subject = blue, color = green, presentation = amber) */
+.filters { margin: 0 10px 18px; font-family: var(--sans); }
+.filters summary { cursor: pointer; font-size: .9rem; color: var(--muted); padding: 4px 0; list-style: none; }
+.filters summary::-webkit-details-marker { display: none; }
+.filters summary::before { content: "▸"; display: inline-block; margin-right: 6px; transition: transform .2s; }
+.filters[open] summary::before { transform: rotate(90deg); }
+.filters-active { color: var(--accent); }
+.filters-body { display: grid; gap: 10px; padding: 8px 0 4px; }
+.filter-layer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.filter-layer h3 { margin: 0 6px 0 0; min-width: 6.5em; font: 600 .75rem var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.chip {
+  font: inherit; font-size: .82rem; line-height: 1; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--h); background: var(--t); color: var(--h);
+  transition: background .15s, color .15s;
+}
+.chip .n { opacity: .65; margin-left: 4px; font-size: .75em; }
+.chip:hover { background: #fff; }
+.chip[aria-pressed="true"] { background: var(--h); color: #fff; }
+.chip:focus-visible { outline: 2px solid var(--h); outline-offset: 2px; }
+.chip.subject { --h: #2f5d8a; --t: #e8f0f8; }
+.chip.color { --h: #2e7d4f; --t: #e4f3ea; }
+.chip.presentation { --h: #a8630a; --t: #fbf0dc; }
+.filters-clear { margin-top: 6px; background: none; border: 0; padding: 4px 0; font: inherit; font-size: .85rem; color: var(--accent); text-decoration: underline; cursor: pointer; }
+.empty { text-align: center; color: var(--muted); font-family: var(--sans); padding: 40px 0; }
+.gallery li[hidden] { display: none; }
+
 /* justified rows: flex-grow proportional to aspect ratio, no JS layout needed */
 .gallery { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap); }
 .gallery::after { content: ""; flex-grow: 1000; }
@@ -105,6 +131,7 @@ h1 { margin: 0; font-weight: 400; font-size: clamp(2rem, 4.5vw, 3rem); line-heig
   .lightbox[open] { grid-template-columns: 40px 1fr 40px; }
   .lb-nav { font-size: 2.2rem; padding: 4px; }
   .lb-full { display: none; }
+  .filter-layer h3 { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

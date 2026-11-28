@@ -27,8 +27,9 @@
     });
     document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
     if (paintings.length) {
-      $("#count").textContent = t("gallery.count", { n: paintings.length });
       document.querySelectorAll("#gallery img").forEach((img) => (img.alt = t("gallery.alt", { id: img.dataset.id })));
+      renderFilters();
+      updateView();
       if ($("#lightbox").open) renderLightbox();
     }
   }
@@ -40,10 +41,15 @@
     })
   );
 
-  // ---------- gallery ----------
+  // ---------- state ----------
   let paintings = [];
+  let layers = [];           // from tags.json
+  const active = new Set();  // active tag codes
+  let view = [];             // indices into `paintings` currently visible
   const gallery = $("#gallery");
+  const items = [];          // <li> per painting
 
+  // ---------- gallery ----------
   function buildGallery() {
     const frag = document.createDocumentFragment();
     paintings.forEach((p, i) => {
@@ -60,6 +66,7 @@
       img.addEventListener("load", () => img.classList.add("loaded"));
       if (img.complete) img.classList.add("loaded");
       btn.append(img); li.append(btn); frag.append(li);
+      items.push(li);
     });
     gallery.append(frag);
   }
@@ -68,29 +75,105 @@
     if (btn) openLightbox(+btn.dataset.index);
   });
 
-  // ---------- lightbox ----------
+  // ---------- filters ----------
+  // A painting is shown when, for every layer that has active tags, it has at least one of them
+  // (OR inside a level, AND across levels).
+  const matches = (p) =>
+    layers.every((l) => {
+      const on = l.tags.filter((tg) => active.has(tg.code));
+      return !on.length || on.some((tg) => p.tags.includes(tg.code));
+    });
+
+  function renderFilters() {
+    const body = $("#filters-body");
+    body.textContent = "";
+    for (const l of layers) {
+      const row = document.createElement("div");
+      row.className = "filter-layer";
+      const h = document.createElement("h3");
+      h.textContent = l.title[lang] || l.title.es;
+      row.append(h);
+      for (const tg of l.tags) {
+        const n = paintings.filter((p) => p.tags.includes(tg.code)).length;
+        if (!n) continue;
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = `chip ${l.code}`;
+        b.dataset.code = tg.code;
+        b.setAttribute("aria-pressed", String(active.has(tg.code)));
+        b.append(tg.description[lang] || tg.description.es);
+        const c = document.createElement("span");
+        c.className = "n"; c.textContent = n;
+        b.append(c);
+        row.append(b);
+      }
+      body.append(row);
+    }
+  }
+  $("#filters-body").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip");
+    if (!b) return;
+    const code = b.dataset.code;
+    active.has(code) ? active.delete(code) : active.add(code);
+    b.setAttribute("aria-pressed", String(active.has(code)));
+    updateView();
+    writeHash();
+  });
+  $("#filters-clear").addEventListener("click", () => {
+    active.clear();
+    renderFilters(); updateView(); writeHash();
+  });
+
+  function updateView() {
+    view = [];
+    paintings.forEach((p, i) => {
+      const show = matches(p);
+      items[i].hidden = !show;
+      if (show) view.push(i);
+    });
+    const total = paintings.length;
+    $("#count").textContent = active.size
+      ? t("gallery.countFiltered", { n: view.length, total })
+      : t("gallery.count", { n: total });
+    $("#empty").hidden = view.length > 0;
+    $("#filters-clear").hidden = active.size === 0;
+    $("#filters-active").textContent = active.size ? `· ${t("filter.active", { n: active.size })}` : "";
+  }
+
+  // shareable filter state: #f=horses,framed
+  function writeHash() {
+    const h = active.size ? `#f=${[...active].join(",")}` : location.pathname + location.search;
+    history.replaceState(null, "", h);
+  }
+  function readHash() {
+    const m = /^#f=([\w,-]+)$/.exec(location.hash);
+    if (!m) return;
+    const known = new Set(layers.flatMap((l) => l.tags.map((tg) => tg.code)));
+    m[1].split(",").forEach((c) => known.has(c) && active.add(c));
+  }
+
+  // ---------- lightbox (navigates within the current filtered view) ----------
   const dlg = $("#lightbox"), lbImg = $("#lb-img");
-  let current = 0;
+  let pos = 0; // position inside `view`
 
   function renderLightbox() {
-    const p = paintings[current];
+    const p = paintings[view[pos]];
     lbImg.src = p.medium;
     lbImg.alt = t("lightbox.title", { id: p.id });
     $("#lb-title").textContent = t("lightbox.title", { id: p.id });
-    $("#lb-pos").textContent = t("lightbox.position", { i: current + 1, n: paintings.length });
+    $("#lb-pos").textContent = t("lightbox.position", { i: pos + 1, n: view.length });
     $("#lb-full").href = p.full;
-    // warm the neighbours
-    [current - 1, current + 1].forEach((j) => {
-      if (paintings[j]) new Image().src = paintings[j].medium;
+    [pos - 1, pos + 1].forEach((j) => {
+      if (view[j] !== undefined) new Image().src = paintings[view[j]].medium;
     });
   }
-  function openLightbox(i) {
-    current = i;
+  function openLightbox(index) {
+    pos = Math.max(0, view.indexOf(index));
     if (!dlg.open) dlg.showModal();
     renderLightbox();
   }
   const go = (d) => {
-    current = (current + d + paintings.length) % paintings.length;
+    pos = (pos + d + view.length) % view.length;
     renderLightbox();
   };
   $("#lb-prev").addEventListener("click", () => go(-1));
@@ -111,8 +194,14 @@
 
   // ---------- init ----------
   applyLang();
-  fetch("gallery.json")
-    .then((r) => r.json())
-    .then((m) => { paintings = m.paintings; buildGallery(); applyLang(); })
-    .catch((err) => console.error("gallery.json failed", err));
+  Promise.all([fetch("gallery.json").then((r) => r.json()), fetch("tags.json").then((r) => r.json())])
+    .then(([g, tg]) => {
+      paintings = g.paintings;
+      layers = tg.layers;
+      buildGallery();
+      readHash();
+      if (matchMedia("(max-width: 760px)").matches && !active.size) $("#filters").open = false;
+      applyLang();
+    })
+    .catch((err) => console.error("data load failed", err));
 })();

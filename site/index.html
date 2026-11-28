@@ -43,7 +43,13 @@
         <h2 id="gallery-title" data-i18n="gallery.title"></h2>
         <p class="count" id="count"></p>
       </div>
+      <details class="filters" id="filters" open>
+        <summary><span data-i18n="filter.title"></span> <span class="filters-active" id="filters-active"></span></summary>
+        <div class="filters-body" id="filters-body"></div>
+        <button type="button" class="filters-clear" id="filters-clear" data-i18n="filter.clear" hidden></button>
+      </details>
       <ul class="gallery" id="gallery"></ul>
+      <p class="empty" id="empty" data-i18n="gallery.empty" hidden></p>
     </section>
   </main>
 
