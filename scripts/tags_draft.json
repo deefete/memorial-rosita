@@ -1,0 +1,855 @@
+{
+ "001": [
+  "landscape",
+  "trees-forest",
+  "rivers-lakes",
+  "green",
+  "framed"
+ ],
+ "002": [
+  "still-life",
+  "warm",
+  "framed"
+ ],
+ "003": [
+  "landscape",
+  "trees-forest",
+  "green",
+  "framed"
+ ],
+ "004": [
+  "towns-architecture",
+  "green",
+  "framed"
+ ],
+ "005": [
+  "landscape",
+  "mountains",
+  "rivers-lakes",
+  "blue",
+  "framed"
+ ],
+ "006": [
+  "trees-forest",
+  "golden",
+  "framed"
+ ],
+ "007": [
+  "flowers",
+  "green",
+  "framed"
+ ],
+ "008": [
+  "landscape",
+  "sea-coast",
+  "sunset-sky",
+  "bright",
+  "framed"
+ ],
+ "009": [
+  "landscape",
+  "mountains",
+  "golden",
+  "framed"
+ ],
+ "010": [
+  "still-life",
+  "warm",
+  "framed"
+ ],
+ "011": [
+  "portraits",
+  "framed"
+ ],
+ "012": [
+  "horses",
+  "golden",
+  "framed"
+ ],
+ "013": [
+  "landscape",
+  "rivers-lakes",
+  "green",
+  "framed"
+ ],
+ "014": [
+  "landscape",
+  "trees-forest",
+  "rivers-lakes",
+  "green",
+  "framed"
+ ],
+ "015": [
+  "trees-forest",
+  "green",
+  "framed"
+ ],
+ "016": [
+  "landscape",
+  "trees-forest",
+  "rivers-lakes",
+  "boats-ports",
+  "golden",
+  "framed"
+ ],
+ "017": [
+  "sea-coast",
+  "boats-ports",
+  "towns-architecture",
+  "golden",
+  "framed"
+ ],
+ "018": [
+  "sea-coast",
+  "bright",
+  "framed"
+ ],
+ "019": [
+  "portraits",
+  "golden",
+  "framed"
+ ],
+ "020": [
+  "landscape",
+  "trees-forest",
+  "green",
+  "framed"
+ ],
+ "021": [
+  "trees-forest",
+  "golden",
+  "framed"
+ ],
+ "022": [
+  "towns-architecture",
+  "golden",
+  "framed"
+ ],
+ "023": [
+  "landscape",
+  "animals",
+  "framed"
+ ],
+ "024": [
+  "trees-forest",
+  "rivers-lakes",
+  "towns-architecture",
+  "golden",
+  "framed"
+ ],
+ "025": [
+  "trees-forest",
+  "rivers-lakes",
+  "green",
+  "framed"
+ ],
+ "026": [
+  "mountains",
+  "flowers",
+  "framed"
+ ],
+ "027": [
+  "still-life",
+  "warm",
+  "dark",
+  "framed"
+ ],
+ "028": [
+  "landscape",
+  "mountains",
+  "towns-architecture",
+  "green",
+  "framed"
+ ],
+ "029": [
+  "still-life",
+  "golden",
+  "framed"
+ ],
+ "030": [
+  "sea-coast",
+  "boats-ports",
+  "sepia",
+  "framed"
+ ],
+ "031": [
+  "landscape",
+  "green",
+  "framed"
+ ],
+ "032": [
+  "mountains",
+  "towns-architecture",
+  "framed"
+ ],
+ "033": [
+  "sea-coast",
+  "sunset-sky",
+  "framed"
+ ],
+ "034": [
+  "landscape",
+  "trees-forest",
+  "green",
+  "framed"
+ ],
+ "035": [
+  "figures",
+  "warm",
+  "not-framed"
+ ],
+ "036": [
+  "landscape",
+  "trees-forest",
+  "green",
+  "not-framed"
+ ],
+ "037": [
+  "trees-forest",
+  "towns-architecture",
+  "autumn",
+  "not-framed"
+ ],
+ "038": [
+  "still-life",
+  "blue",
+  "not-framed"
+ ],
+ "039": [
+  "horses",
+  "not-framed"
+ ],
+ "040": [
+  "towns-architecture",
+  "blue",
+  "dark",
+  "not-framed"
+ ],
+ "041": [
+  "towns-architecture",
+  "not-framed"
+ ],
+ "042": [
+  "sea-coast",
+  "boats-ports",
+  "towns-architecture",
+  "not-framed"
+ ],
+ "043": [
+  "rivers-lakes",
+  "towns-architecture",
+  "not-framed"
+ ],
+ "044": [
+  "still-life",
+  "not-framed"
+ ],
+ "045": [
+  "horses",
+  "golden",
+  "not-framed"
+ ],
+ "046": [
+  "horses",
+  "not-framed"
+ ],
+ "047": [
+  "horses",
+  "warm",
+  "not-framed"
+ ],
+ "048": [
+  "landscape",
+  "horses",
+  "golden",
+  "not-framed"
+ ],
+ "049": [
+  "animals",
+  "bright",
+  "not-framed"
+ ],
+ "050": [
+  "trees-forest",
+  "green",
+  "not-framed"
+ ],
+ "051": [
+  "flowers",
+  "not-framed"
+ ],
+ "052": [
+  "flowers",
+  "golden",
+  "dark",
+  "not-framed"
+ ],
+ "053": [
+  "sea-coast",
+  "sunset-sky",
+  "bright",
+  "not-framed"
+ ],
+ "054": [
+  "landscape",
+  "trees-forest",
+  "green",
+  "not-framed"
+ ],
+ "055": [
+  "sea-coast",
+  "towns-architecture",
+  "not-framed"
+ ],
+ "056": [
+  "flowers",
+  "warm",
+  "bright",
+  "not-framed"
+ ],
+ "057": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "058": [
+  "still-life",
+  "not-framed"
+ ],
+ "059": [
+  "landscape",
+  "trees-forest",
+  "autumn",
+  "golden",
+  "not-framed"
+ ],
+ "060": [
+  "sea-coast",
+  "sunset-sky",
+  "bright",
+  "not-framed"
+ ],
+ "061": [
+  "towns-architecture",
+  "figures",
+  "golden",
+  "not-framed"
+ ],
+ "062": [
+  "trees-forest",
+  "rivers-lakes",
+  "autumn",
+  "golden",
+  "not-framed"
+ ],
+ "063": [
+  "trees-forest",
+  "rivers-lakes",
+  "autumn",
+  "not-framed"
+ ],
+ "064": [
+  "horses",
+  "warm",
+  "not-framed"
+ ],
+ "065": [
+  "horses",
+  "framed"
+ ],
+ "066": [
+  "trees-forest",
+  "green",
+  "framed"
+ ],
+ "067": [
+  "figures",
+  "bright",
+  "framed"
+ ],
+ "068": [
+  "still-life",
+  "golden",
+  "framed"
+ ],
+ "069": [
+  "towns-architecture",
+  "warm",
+  "dark",
+  "framed"
+ ],
+ "070": [
+  "landscape",
+  "mountains",
+  "rivers-lakes",
+  "framed"
+ ],
+ "071": [
+  "landscape",
+  "mountains",
+  "towns-architecture",
+  "green",
+  "not-framed"
+ ],
+ "072": [
+  "rivers-lakes",
+  "boats-ports",
+  "sunset-sky",
+  "not-framed"
+ ],
+ "073": [
+  "landscape",
+  "sunset-sky",
+  "green",
+  "not-framed"
+ ],
+ "074": [
+  "landscape",
+  "mountains",
+  "autumn",
+  "green",
+  "dark",
+  "not-framed"
+ ],
+ "075": [
+  "trees-forest",
+  "rivers-lakes",
+  "autumn",
+  "golden",
+  "not-framed"
+ ],
+ "076": [
+  "landscape",
+  "green",
+  "not-framed"
+ ],
+ "077": [
+  "landscape",
+  "green",
+  "not-framed"
+ ],
+ "078": [
+  "still-life",
+  "dark",
+  "not-framed"
+ ],
+ "079": [
+  "towns-architecture",
+  "figures",
+  "not-framed"
+ ],
+ "080": [
+  "towns-architecture",
+  "not-framed"
+ ],
+ "081": [
+  "towns-architecture",
+  "sepia",
+  "not-framed"
+ ],
+ "082": [
+  "animals",
+  "figures",
+  "not-framed"
+ ],
+ "083": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "084": [
+  "flowers",
+  "warm",
+  "bright",
+  "not-framed"
+ ],
+ "085": [
+  "landscape",
+  "horses",
+  "green",
+  "not-framed"
+ ],
+ "086": [
+  "towns-architecture",
+  "golden",
+  "bright",
+  "not-framed"
+ ],
+ "087": [
+  "landscape",
+  "horses",
+  "green",
+  "not-framed"
+ ],
+ "088": [
+  "sea-coast",
+  "not-framed"
+ ],
+ "089": [
+  "landscape",
+  "trees-forest",
+  "not-framed"
+ ],
+ "090": [
+  "portraits",
+  "golden",
+  "not-framed"
+ ],
+ "091": [
+  "trees-forest",
+  "rivers-lakes",
+  "autumn",
+  "not-framed"
+ ],
+ "092": [
+  "horses",
+  "not-framed"
+ ],
+ "093": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "094": [
+  "portraits",
+  "golden",
+  "not-framed"
+ ],
+ "095": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "096": [
+  "figures",
+  "green",
+  "not-framed"
+ ],
+ "097": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "098": [
+  "landscape",
+  "trees-forest",
+  "animals",
+  "green",
+  "not-framed"
+ ],
+ "099": [
+  "landscape",
+  "animals",
+  "green",
+  "not-framed"
+ ],
+ "100": [
+  "landscape",
+  "sea-coast",
+  "green",
+  "not-framed"
+ ],
+ "101": [
+  "boats-ports",
+  "towns-architecture",
+  "not-framed"
+ ],
+ "102": [
+  "landscape",
+  "green",
+  "not-framed"
+ ],
+ "103": [
+  "landscape",
+  "sea-coast",
+  "golden",
+  "not-framed"
+ ],
+ "104": [
+  "sea-coast",
+  "golden",
+  "not-framed"
+ ],
+ "105": [
+  "sea-coast",
+  "sepia",
+  "not-framed"
+ ],
+ "106": [
+  "sea-coast",
+  "not-framed"
+ ],
+ "107": [
+  "landscape",
+  "rivers-lakes",
+  "green",
+  "not-framed"
+ ],
+ "108": [
+  "landscape",
+  "not-framed"
+ ],
+ "109": [
+  "still-life",
+  "not-framed"
+ ],
+ "110": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "111": [
+  "landscape",
+  "green",
+  "not-framed"
+ ],
+ "112": [
+  "landscape",
+  "golden",
+  "not-framed"
+ ],
+ "113": [
+  "landscape",
+  "golden",
+  "not-framed"
+ ],
+ "114": [
+  "landscape",
+  "trees-forest",
+  "green",
+  "not-framed"
+ ],
+ "115": [
+  "trees-forest",
+  "rivers-lakes",
+  "not-framed"
+ ],
+ "116": [
+  "landscape",
+  "mountains",
+  "towns-architecture",
+  "golden",
+  "not-framed"
+ ],
+ "117": [
+  "trees-forest",
+  "rivers-lakes",
+  "autumn",
+  "golden",
+  "not-framed"
+ ],
+ "118": [
+  "trees-forest",
+  "rivers-lakes",
+  "green",
+  "dark",
+  "not-framed"
+ ],
+ "119": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "120": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "121": [
+  "trees-forest",
+  "rivers-lakes",
+  "golden",
+  "not-framed"
+ ],
+ "122": [
+  "landscape",
+  "trees-forest",
+  "green",
+  "not-framed"
+ ],
+ "123": [
+  "still-life",
+  "green",
+  "not-framed"
+ ],
+ "124": [
+  "still-life",
+  "golden",
+  "not-framed"
+ ],
+ "125": [
+  "still-life",
+  "golden",
+  "bright",
+  "not-framed"
+ ],
+ "126": [
+  "landscape",
+  "trees-forest",
+  "autumn",
+  "warm",
+  "not-framed"
+ ],
+ "127": [
+  "still-life",
+  "warm",
+  "not-framed"
+ ],
+ "128": [
+  "still-life",
+  "warm",
+  "not-framed"
+ ],
+ "129": [
+  "still-life",
+  "warm",
+  "not-framed"
+ ],
+ "130": [
+  "figures",
+  "blue",
+  "warm",
+  "not-framed"
+ ],
+ "131": [
+  "portraits",
+  "warm",
+  "not-framed"
+ ],
+ "132": [
+  "landscape",
+  "mountains",
+  "rivers-lakes",
+  "blue",
+  "not-framed"
+ ],
+ "133": [
+  "landscape",
+  "rivers-lakes",
+  "figures",
+  "warm",
+  "not-framed"
+ ],
+ "134": [
+  "still-life",
+  "warm",
+  "not-framed"
+ ],
+ "135": [
+  "figures",
+  "warm",
+  "not-framed"
+ ],
+ "136": [
+  "still-life",
+  "warm",
+  "not-framed"
+ ],
+ "137": [
+  "portraits",
+  "sepia",
+  "not-framed"
+ ],
+ "138": [
+  "rivers-lakes",
+  "boats-ports",
+  "sepia",
+  "not-framed"
+ ],
+ "139": [
+  "landscape",
+  "mountains",
+  "animals",
+  "black-white",
+  "not-framed"
+ ],
+ "140": [
+  "towns-architecture",
+  "warm",
+  "not-framed"
+ ],
+ "141": [
+  "towns-architecture",
+  "sepia",
+  "not-framed"
+ ],
+ "142": [
+  "towns-architecture",
+  "warm",
+  "bright",
+  "not-framed"
+ ],
+ "143": [
+  "towns-architecture",
+  "sepia",
+  "not-framed"
+ ],
+ "144": [
+  "mountains",
+  "boats-ports",
+  "warm",
+  "not-framed"
+ ],
+ "145": [
+  "towns-architecture",
+  "sepia",
+  "not-framed"
+ ],
+ "146": [
+  "mountains",
+  "sea-coast",
+  "boats-ports",
+  "black-white",
+  "not-framed"
+ ],
+ "147": [
+  "portraits",
+  "black-white",
+  "not-framed"
+ ],
+ "148": [
+  "portraits",
+  "black-white",
+  "not-framed"
+ ],
+ "149": [
+  "boats-ports",
+  "towns-architecture",
+  "warm",
+  "not-framed"
+ ],
+ "150": [
+  "landscape",
+  "trees-forest",
+  "black-white",
+  "not-framed"
+ ],
+ "151": [
+  "landscape",
+  "trees-forest",
+  "black-white",
+  "not-framed"
+ ],
+ "152": [
+  "landscape",
+  "trees-forest",
+  "rivers-lakes",
+  "black-white",
+  "not-framed"
+ ],
+ "153": [
+  "figures",
+  "black-white",
+  "not-framed"
+ ],
+ "154": [
+  "towns-architecture",
+  "black-white",
+  "not-framed"
+ ],
+ "155": [
+  "towns-architecture",
+  "black-white",
+  "not-framed"
+ ]
+}

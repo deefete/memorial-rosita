@@ -1,0 +1,156 @@
+# id: subject tags (draft by Claude from contact sheets; to be reviewed)
+001: rivers-lakes trees-forest landscape
+002: still-life
+003: landscape trees-forest
+004: towns-architecture
+005: rivers-lakes mountains landscape
+006: trees-forest
+007: flowers
+008: landscape sea-coast sunset-sky
+009: landscape mountains
+010: still-life
+011: portraits
+012: horses
+013: landscape rivers-lakes
+014: rivers-lakes trees-forest landscape
+015: trees-forest
+016: rivers-lakes boats-ports trees-forest landscape
+017: boats-ports towns-architecture sea-coast
+018: sea-coast
+019: portraits
+020: landscape trees-forest
+021: trees-forest
+022: towns-architecture
+023: animals landscape
+024: towns-architecture trees-forest rivers-lakes
+025: trees-forest rivers-lakes
+026: flowers mountains
+027: still-life
+028: mountains towns-architecture landscape
+029: still-life
+030: boats-ports sea-coast
+031: landscape
+032: mountains towns-architecture
+033: sunset-sky sea-coast
+034: trees-forest landscape
+035: figures
+036: trees-forest landscape
+037: towns-architecture autumn trees-forest
+038: still-life
+039: horses
+040: towns-architecture
+041: towns-architecture
+042: towns-architecture boats-ports sea-coast
+043: towns-architecture rivers-lakes
+044: still-life
+045: horses
+046: horses
+047: horses
+048: horses landscape
+049: animals
+050: trees-forest
+051: flowers
+052: flowers
+053: sea-coast sunset-sky
+054: landscape trees-forest
+055: towns-architecture sea-coast
+056: flowers
+057: still-life
+058: still-life
+059: autumn trees-forest landscape
+060: sea-coast sunset-sky
+061: figures towns-architecture
+062: autumn rivers-lakes trees-forest
+063: autumn trees-forest rivers-lakes
+064: horses
+065: horses
+066: trees-forest
+067: figures
+068: still-life
+069: towns-architecture
+070: mountains landscape rivers-lakes
+071: mountains towns-architecture landscape
+072: sunset-sky rivers-lakes boats-ports
+073: landscape sunset-sky
+074: landscape mountains autumn
+075: autumn rivers-lakes trees-forest
+076: landscape
+077: landscape
+078: still-life
+079: figures towns-architecture
+080: towns-architecture
+081: towns-architecture
+082: animals figures
+083: still-life
+084: flowers
+085: horses landscape
+086: towns-architecture
+087: horses landscape
+088: sea-coast
+089: landscape trees-forest
+090: portraits
+091: autumn rivers-lakes trees-forest
+092: horses
+093: still-life
+094: portraits
+095: still-life
+096: figures
+097: still-life
+098: animals landscape trees-forest
+099: animals landscape
+100: sea-coast landscape
+101: towns-architecture boats-ports
+102: landscape
+103: sea-coast landscape
+104: sea-coast
+105: sea-coast
+106: sea-coast
+107: rivers-lakes landscape
+108: landscape
+109: still-life
+110: still-life
+111: landscape
+112: landscape
+113: landscape
+114: trees-forest landscape
+115: trees-forest rivers-lakes
+116: mountains towns-architecture landscape
+117: autumn rivers-lakes trees-forest
+118: trees-forest rivers-lakes
+119: still-life
+120: still-life
+121: trees-forest rivers-lakes
+122: landscape trees-forest
+123: still-life
+124: still-life
+125: still-life
+126: trees-forest autumn landscape
+127: still-life
+128: still-life
+129: still-life
+130: figures
+131: portraits
+132: mountains rivers-lakes landscape
+133: figures landscape rivers-lakes
+134: still-life
+135: figures
+136: still-life
+137: portraits
+138: boats-ports rivers-lakes
+139: animals landscape mountains
+140: towns-architecture
+141: towns-architecture
+142: towns-architecture
+143: towns-architecture
+144: boats-ports mountains
+145: towns-architecture
+146: boats-ports mountains sea-coast
+147: portraits
+148: portraits
+149: boats-ports towns-architecture
+150: trees-forest landscape
+151: trees-forest landscape
+152: trees-forest landscape rivers-lakes
+153: figures
+154: towns-architecture
+155: towns-architecture

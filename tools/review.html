@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tag review (local, not published)</title>
+<style>
+ body{font:14px system-ui,sans-serif;margin:0;background:#f4f1ec;color:#222}
+ header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #ddd;padding:10px 14px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+ header select,header button{font:inherit;padding:5px 9px}
+ #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px;padding:14px}
+ .card{background:#fff;border:1px solid #ddd;border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+ .card.changed{border-color:#c47a00;box-shadow:0 0 0 2px #f2d9a6}
+ .card .pic{height:230px;background:#ddd;display:flex;align-items:center;justify-content:center}
+ .card img{max-width:100%;max-height:100%;cursor:zoom-in}
+ .card .id{font-weight:700;padding:6px 10px 0}
+ .layer{padding:4px 10px;display:flex;flex-wrap:wrap;gap:4px}
+ .chip{border:1px solid #bbb;border-radius:99px;padding:2px 9px;background:#fafafa;cursor:pointer;font-size:12px;user-select:none}
+ .chip.on{background:#2b2622;color:#fff;border-color:#2b2622}
+ .chip.auto.on{background:#6b5b4d}
+ .legend{color:#666;font-size:12px}
+</style></head><body>
+<header>
+ <strong>Tag review</strong>
+ <label>Filter: <select id="f"></select></label>
+ <label><input type="checkbox" id="chg"> only changed</label>
+ <button id="exp">Download tags_reviewed.json</button>
+ <button id="reset">Reset all to draft</button>
+ <span id="stat" class="legend"></span>
+ <span class="legend">Click chips to toggle. Orange card = differs from draft. Autosaved in this browser.</span>
+</header>
+<div id="grid"></div>
+<script>
+(async()=>{
+ const [vocab,draft,gal]=await Promise.all([
+  fetch('../site/tags.json').then(r=>r.json()),
+  fetch('../scripts/tags_draft.json').then(r=>r.json()),
+  fetch('../site/gallery.json').then(r=>r.json())]);
+ const KEY='tagreview-v1';
+ let state=JSON.parse(localStorage.getItem(KEY)||'null')||structuredClone(draft);
+ const save=()=>localStorage.setItem(KEY,JSON.stringify(state));
+ const same=(a,b)=>JSON.stringify([...a].sort())===JSON.stringify([...b].sort());
+ const grid=document.getElementById('grid'),f=document.getElementById('f'),chg=document.getElementById('chg');
+ f.innerHTML='<option value="">all paintings</option>'+vocab.layers.flatMap(l=>l.tags.map(t=>`<option value="${t.code}">${l.code}: ${t.code} – ${t.description.es}</option>`)).join('');
+ function render(){
+  grid.innerHTML='';let shown=0,changed=0;
+  for(const p of gal.paintings){
+   const cur=state[p.id],isCh=!same(cur,draft[p.id]);if(isCh)changed++;
+   if(f.value&&!cur.includes(f.value))continue;
+   if(chg.checked&&!isCh)continue;shown++;
+   const c=document.createElement('div');c.className='card'+(isCh?' changed':'');
+   c.innerHTML=`<div class="pic"><img src="../site/${p.medium}" loading="lazy" alt=""></div><div class="id">${p.id}</div>`;
+   c.querySelector('img').onclick=()=>window.open('../site/'+p.full);
+   for(const l of vocab.layers){
+    const d=document.createElement('div');d.className='layer';
+    for(const t of l.tags){
+     const b=document.createElement('span');
+     b.className='chip'+(cur.includes(t.code)?' on':'')+(l.code!=='subject'?' auto':'');
+     b.textContent=t.code;b.title=t.description.es+' / '+t.description.en;
+     b.onclick=()=>{
+      const s=new Set(state[p.id]);
+      if(l.multi===false)l.tags.forEach(x=>s.delete(x.code));
+      s.has(t.code)&&l.multi!==false?s.delete(t.code):s.add(t.code);
+      state[p.id]=[...s];save();render();};
+     d.append(b);}
+    c.append(d);}
+   grid.append(c);}
+  document.getElementById('stat').textContent=`${shown} shown · ${changed} changed`;
+ }
+ f.onchange=chg.onchange=render;
+ document.getElementById('reset').onclick=()=>{if(confirm('Discard all edits?')){state=structuredClone(draft);save();render();}};
+ document.getElementById('exp').onclick=()=>{
+  const out={};for(const id of Object.keys(state))out[id]=state[id];
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,1)],{type:'application/json'}));
+  a.download='tags_reviewed.json';a.click();};
+ render();
+})();
+</script></body></html>
