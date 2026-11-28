@@ -14,7 +14,15 @@
    "width": 1400,
    "height": 1154,
    "thumbWidth": 480,
-   "thumbHeight": 396
+   "thumbHeight": 396,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "rivers-lakes",
+    "green",
+    "blue",
+    "framed"
+   ]
   },
   {
    "id": "002",
@@ -24,7 +32,12 @@
    "width": 1400,
    "height": 1176,
    "thumbWidth": 480,
-   "thumbHeight": 403
+   "thumbHeight": 403,
+   "tags": [
+    "still-life",
+    "warm",
+    "framed"
+   ]
   },
   {
    "id": "003",
@@ -34,7 +47,14 @@
    "width": 1400,
    "height": 1188,
    "thumbWidth": 480,
-   "thumbHeight": 407
+   "thumbHeight": 407,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "green",
+    "blue",
+    "framed"
+   ]
   },
   {
    "id": "004",
@@ -44,7 +64,12 @@
    "width": 1400,
    "height": 1137,
    "thumbWidth": 480,
-   "thumbHeight": 390
+   "thumbHeight": 390,
+   "tags": [
+    "towns-architecture",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "005",
@@ -54,7 +79,14 @@
    "width": 1400,
    "height": 1123,
    "thumbWidth": 480,
-   "thumbHeight": 385
+   "thumbHeight": 385,
+   "tags": [
+    "landscape",
+    "mountains",
+    "rivers-lakes",
+    "blue",
+    "framed"
+   ]
   },
   {
    "id": "006",
@@ -64,7 +96,13 @@
    "width": 1400,
    "height": 1151,
    "thumbWidth": 480,
-   "thumbHeight": 395
+   "thumbHeight": 395,
+   "tags": [
+    "trees-forest",
+    "green",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "007",
@@ -74,7 +112,12 @@
    "width": 1400,
    "height": 1138,
    "thumbWidth": 480,
-   "thumbHeight": 390
+   "thumbHeight": 390,
+   "tags": [
+    "flowers",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "008",
@@ -84,7 +127,15 @@
    "width": 1400,
    "height": 1145,
    "thumbWidth": 480,
-   "thumbHeight": 393
+   "thumbHeight": 393,
+   "tags": [
+    "landscape",
+    "sea-coast",
+    "sunset-sky",
+    "blue",
+    "bright",
+    "framed"
+   ]
   },
   {
    "id": "009",
@@ -94,7 +145,13 @@
    "width": 1400,
    "height": 1143,
    "thumbWidth": 480,
-   "thumbHeight": 392
+   "thumbHeight": 392,
+   "tags": [
+    "landscape",
+    "mountains",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "010",
@@ -104,7 +161,12 @@
    "width": 1400,
    "height": 1128,
    "thumbWidth": 480,
-   "thumbHeight": 387
+   "thumbHeight": 387,
+   "tags": [
+    "still-life",
+    "warm",
+    "framed"
+   ]
   },
   {
    "id": "011",
@@ -114,7 +176,13 @@
    "width": 1082,
    "height": 1400,
    "thumbWidth": 371,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "portraits",
+    "green",
+    "blue",
+    "framed"
+   ]
   },
   {
    "id": "012",
@@ -124,7 +192,12 @@
    "width": 1157,
    "height": 1400,
    "thumbWidth": 397,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "horses",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "013",
@@ -134,7 +207,13 @@
    "width": 1164,
    "height": 1400,
    "thumbWidth": 399,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "landscape",
+    "rivers-lakes",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "014",
@@ -144,7 +223,14 @@
    "width": 1400,
    "height": 1145,
    "thumbWidth": 480,
-   "thumbHeight": 393
+   "thumbHeight": 393,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "rivers-lakes",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "015",
@@ -154,7 +240,12 @@
    "width": 1193,
    "height": 1400,
    "thumbWidth": 409,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "trees-forest",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "016",
@@ -164,7 +255,15 @@
    "width": 1400,
    "height": 1159,
    "thumbWidth": 480,
-   "thumbHeight": 397
+   "thumbHeight": 397,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "rivers-lakes",
+    "boats-ports",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "017",
@@ -174,7 +273,15 @@
    "width": 1400,
    "height": 1171,
    "thumbWidth": 480,
-   "thumbHeight": 402
+   "thumbHeight": 402,
+   "tags": [
+    "sea-coast",
+    "boats-ports",
+    "towns-architecture",
+    "blue",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "018",
@@ -184,7 +291,14 @@
    "width": 1400,
    "height": 1130,
    "thumbWidth": 480,
-   "thumbHeight": 388
+   "thumbHeight": 388,
+   "tags": [
+    "sea-coast",
+    "green",
+    "blue",
+    "bright",
+    "framed"
+   ]
   },
   {
    "id": "019",
@@ -194,7 +308,12 @@
    "width": 1083,
    "height": 1400,
    "thumbWidth": 371,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "portraits",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "020",
@@ -204,7 +323,13 @@
    "width": 1400,
    "height": 1128,
    "thumbWidth": 480,
-   "thumbHeight": 387
+   "thumbHeight": 387,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "021",
@@ -214,7 +339,12 @@
    "width": 1400,
    "height": 1149,
    "thumbWidth": 480,
-   "thumbHeight": 394
+   "thumbHeight": 394,
+   "tags": [
+    "trees-forest",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "022",
@@ -224,7 +354,12 @@
    "width": 1400,
    "height": 1187,
    "thumbWidth": 480,
-   "thumbHeight": 407
+   "thumbHeight": 407,
+   "tags": [
+    "towns-architecture",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "023",
@@ -234,7 +369,12 @@
    "width": 1171,
    "height": 1400,
    "thumbWidth": 401,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "landscape",
+    "animals",
+    "framed"
+   ]
   },
   {
    "id": "024",
@@ -244,7 +384,14 @@
    "width": 1400,
    "height": 1111,
    "thumbWidth": 480,
-   "thumbHeight": 381
+   "thumbHeight": 381,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "towns-architecture",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "025",
@@ -254,7 +401,13 @@
    "width": 1158,
    "height": 1400,
    "thumbWidth": 397,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "026",
@@ -264,7 +417,14 @@
    "width": 1400,
    "height": 1178,
    "thumbWidth": 480,
-   "thumbHeight": 404
+   "thumbHeight": 404,
+   "tags": [
+    "mountains",
+    "flowers",
+    "blue",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "027",
@@ -274,7 +434,13 @@
    "width": 1167,
    "height": 1400,
    "thumbWidth": 400,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "still-life",
+    "warm",
+    "dark",
+    "framed"
+   ]
   },
   {
    "id": "028",
@@ -284,7 +450,14 @@
    "width": 1148,
    "height": 1400,
    "thumbWidth": 394,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "landscape",
+    "mountains",
+    "towns-architecture",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "029",
@@ -294,7 +467,13 @@
    "width": 1204,
    "height": 1400,
    "thumbWidth": 413,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "still-life",
+    "sepia",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "030",
@@ -304,7 +483,14 @@
    "width": 1400,
    "height": 1181,
    "thumbWidth": 480,
-   "thumbHeight": 405
+   "thumbHeight": 405,
+   "tags": [
+    "sea-coast",
+    "boats-ports",
+    "blue",
+    "warm",
+    "framed"
+   ]
   },
   {
    "id": "031",
@@ -314,7 +500,12 @@
    "width": 1400,
    "height": 1149,
    "thumbWidth": 480,
-   "thumbHeight": 394
+   "thumbHeight": 394,
+   "tags": [
+    "landscape",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "032",
@@ -324,7 +515,12 @@
    "width": 1400,
    "height": 1083,
    "thumbWidth": 480,
-   "thumbHeight": 371
+   "thumbHeight": 371,
+   "tags": [
+    "mountains",
+    "towns-architecture",
+    "framed"
+   ]
   },
   {
    "id": "033",
@@ -334,7 +530,14 @@
    "width": 1400,
    "height": 1130,
    "thumbWidth": 480,
-   "thumbHeight": 387
+   "thumbHeight": 387,
+   "tags": [
+    "sea-coast",
+    "sunset-sky",
+    "blue",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "034",
@@ -344,7 +547,14 @@
    "width": 1400,
    "height": 1197,
    "thumbWidth": 480,
-   "thumbHeight": 410
+   "thumbHeight": 410,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "green",
+    "blue",
+    "framed"
+   ]
   },
   {
    "id": "035",
@@ -354,7 +564,12 @@
    "width": 1004,
    "height": 1400,
    "thumbWidth": 344,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "figures",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "036",
@@ -364,7 +579,13 @@
    "width": 1400,
    "height": 1099,
    "thumbWidth": 480,
-   "thumbHeight": 377
+   "thumbHeight": 377,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "037",
@@ -374,7 +595,14 @@
    "width": 1400,
    "height": 1110,
    "thumbWidth": 480,
-   "thumbHeight": 381
+   "thumbHeight": 381,
+   "tags": [
+    "trees-forest",
+    "towns-architecture",
+    "autumn",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "038",
@@ -384,7 +612,12 @@
    "width": 1128,
    "height": 1400,
    "thumbWidth": 387,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "still-life",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "039",
@@ -394,7 +627,12 @@
    "width": 1400,
    "height": 1112,
    "thumbWidth": 480,
-   "thumbHeight": 381
+   "thumbHeight": 381,
+   "tags": [
+    "horses",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "040",
@@ -404,7 +642,13 @@
    "width": 1044,
    "height": 1400,
    "thumbWidth": 358,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "blue",
+    "dark",
+    "not-framed"
+   ]
   },
   {
    "id": "041",
@@ -414,7 +658,11 @@
    "width": 1132,
    "height": 1400,
    "thumbWidth": 388,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "not-framed"
+   ]
   },
   {
    "id": "042",
@@ -424,7 +672,13 @@
    "width": 1049,
    "height": 1400,
    "thumbWidth": 359,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "sea-coast",
+    "boats-ports",
+    "towns-architecture",
+    "not-framed"
+   ]
   },
   {
    "id": "043",
@@ -434,7 +688,12 @@
    "width": 1125,
    "height": 1400,
    "thumbWidth": 386,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "rivers-lakes",
+    "towns-architecture",
+    "not-framed"
+   ]
   },
   {
    "id": "044",
@@ -444,7 +703,11 @@
    "width": 1400,
    "height": 1111,
    "thumbWidth": 480,
-   "thumbHeight": 381
+   "thumbHeight": 381,
+   "tags": [
+    "still-life",
+    "not-framed"
+   ]
   },
   {
    "id": "045",
@@ -454,7 +717,12 @@
    "width": 1049,
    "height": 1400,
    "thumbWidth": 359,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "horses",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "046",
@@ -464,7 +732,13 @@
    "width": 1119,
    "height": 1400,
    "thumbWidth": 384,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "horses",
+    "green",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "047",
@@ -474,7 +748,13 @@
    "width": 937,
    "height": 1400,
    "thumbWidth": 321,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "horses",
+    "green",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "048",
@@ -484,7 +764,14 @@
    "width": 922,
    "height": 1400,
    "thumbWidth": 316,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "landscape",
+    "horses",
+    "green",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "049",
@@ -494,7 +781,12 @@
    "width": 945,
    "height": 1400,
    "thumbWidth": 324,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "animals",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "050",
@@ -504,7 +796,12 @@
    "width": 1400,
    "height": 1046,
    "thumbWidth": 480,
-   "thumbHeight": 359
+   "thumbHeight": 359,
+   "tags": [
+    "trees-forest",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "051",
@@ -514,7 +811,12 @@
    "width": 1066,
    "height": 1400,
    "thumbWidth": 366,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "flowers",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "052",
@@ -524,7 +826,13 @@
    "width": 1037,
    "height": 1400,
    "thumbWidth": 356,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "flowers",
+    "golden",
+    "dark",
+    "not-framed"
+   ]
   },
   {
    "id": "053",
@@ -534,7 +842,14 @@
    "width": 1400,
    "height": 1044,
    "thumbWidth": 480,
-   "thumbHeight": 358
+   "thumbHeight": 358,
+   "tags": [
+    "sea-coast",
+    "sunset-sky",
+    "blue",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "054",
@@ -544,7 +859,14 @@
    "width": 1400,
    "height": 1038,
    "thumbWidth": 480,
-   "thumbHeight": 356
+   "thumbHeight": 356,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "green",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "055",
@@ -554,7 +876,14 @@
    "width": 1400,
    "height": 1047,
    "thumbWidth": 480,
-   "thumbHeight": 359
+   "thumbHeight": 359,
+   "tags": [
+    "sea-coast",
+    "towns-architecture",
+    "green",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "056",
@@ -564,7 +893,12 @@
    "width": 1400,
    "height": 1039,
    "thumbWidth": 480,
-   "thumbHeight": 356
+   "thumbHeight": 356,
+   "tags": [
+    "flowers",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "057",
@@ -574,7 +908,12 @@
    "width": 1056,
    "height": 1400,
    "thumbWidth": 362,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "still-life",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "058",
@@ -584,7 +923,11 @@
    "width": 1052,
    "height": 1400,
    "thumbWidth": 361,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "still-life",
+    "not-framed"
+   ]
   },
   {
    "id": "059",
@@ -594,7 +937,14 @@
    "width": 1400,
    "height": 1116,
    "thumbWidth": 480,
-   "thumbHeight": 382
+   "thumbHeight": 382,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "autumn",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "060",
@@ -604,7 +954,14 @@
    "width": 1400,
    "height": 1044,
    "thumbWidth": 480,
-   "thumbHeight": 358
+   "thumbHeight": 358,
+   "tags": [
+    "sea-coast",
+    "sunset-sky",
+    "blue",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "061",
@@ -614,7 +971,14 @@
    "width": 1400,
    "height": 1036,
    "thumbWidth": 480,
-   "thumbHeight": 355
+   "thumbHeight": 355,
+   "tags": [
+    "towns-architecture",
+    "figures",
+    "blue",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "062",
@@ -624,7 +988,14 @@
    "width": 1041,
    "height": 1400,
    "thumbWidth": 357,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "autumn",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "063",
@@ -634,7 +1005,15 @@
    "width": 1055,
    "height": 1400,
    "thumbWidth": 362,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "autumn",
+    "green",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "064",
@@ -644,7 +1023,12 @@
    "width": 1050,
    "height": 1400,
    "thumbWidth": 360,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "horses",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "065",
@@ -654,7 +1038,11 @@
    "width": 1400,
    "height": 1134,
    "thumbWidth": 480,
-   "thumbHeight": 389
+   "thumbHeight": 389,
+   "tags": [
+    "horses",
+    "framed"
+   ]
   },
   {
    "id": "066",
@@ -664,7 +1052,12 @@
    "width": 1400,
    "height": 1192,
    "thumbWidth": 480,
-   "thumbHeight": 409
+   "thumbHeight": 409,
+   "tags": [
+    "trees-forest",
+    "green",
+    "framed"
+   ]
   },
   {
    "id": "067",
@@ -674,7 +1067,12 @@
    "width": 1198,
    "height": 1400,
    "thumbWidth": 411,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "figures",
+    "bright",
+    "framed"
+   ]
   },
   {
    "id": "068",
@@ -684,7 +1082,12 @@
    "width": 1400,
    "height": 1182,
    "thumbWidth": 480,
-   "thumbHeight": 405
+   "thumbHeight": 405,
+   "tags": [
+    "still-life",
+    "golden",
+    "framed"
+   ]
   },
   {
    "id": "069",
@@ -694,7 +1097,13 @@
    "width": 1125,
    "height": 1400,
    "thumbWidth": 386,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "warm",
+    "dark",
+    "framed"
+   ]
   },
   {
    "id": "070",
@@ -704,7 +1113,13 @@
    "width": 1400,
    "height": 1204,
    "thumbWidth": 480,
-   "thumbHeight": 413
+   "thumbHeight": 413,
+   "tags": [
+    "landscape",
+    "mountains",
+    "rivers-lakes",
+    "framed"
+   ]
   },
   {
    "id": "071",
@@ -714,7 +1129,14 @@
    "width": 1400,
    "height": 999,
    "thumbWidth": 480,
-   "thumbHeight": 342
+   "thumbHeight": 342,
+   "tags": [
+    "landscape",
+    "mountains",
+    "towns-architecture",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "072",
@@ -724,7 +1146,15 @@
    "width": 1400,
    "height": 1163,
    "thumbWidth": 480,
-   "thumbHeight": 399
+   "thumbHeight": 399,
+   "tags": [
+    "rivers-lakes",
+    "boats-ports",
+    "sunset-sky",
+    "blue",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "073",
@@ -734,7 +1164,13 @@
    "width": 1400,
    "height": 1049,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "landscape",
+    "sunset-sky",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "074",
@@ -744,7 +1180,15 @@
    "width": 1400,
    "height": 1163,
    "thumbWidth": 480,
-   "thumbHeight": 399
+   "thumbHeight": 399,
+   "tags": [
+    "landscape",
+    "mountains",
+    "autumn",
+    "green",
+    "dark",
+    "not-framed"
+   ]
   },
   {
    "id": "075",
@@ -754,7 +1198,14 @@
    "width": 1400,
    "height": 1122,
    "thumbWidth": 480,
-   "thumbHeight": 385
+   "thumbHeight": 385,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "autumn",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "076",
@@ -764,7 +1215,13 @@
    "width": 1400,
    "height": 1043,
    "thumbWidth": 480,
-   "thumbHeight": 358
+   "thumbHeight": 358,
+   "tags": [
+    "landscape",
+    "green",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "077",
@@ -774,7 +1231,12 @@
    "width": 1400,
    "height": 1045,
    "thumbWidth": 480,
-   "thumbHeight": 358
+   "thumbHeight": 358,
+   "tags": [
+    "landscape",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "078",
@@ -784,7 +1246,12 @@
    "width": 1400,
    "height": 1120,
    "thumbWidth": 480,
-   "thumbHeight": 384
+   "thumbHeight": 384,
+   "tags": [
+    "still-life",
+    "dark",
+    "not-framed"
+   ]
   },
   {
    "id": "079",
@@ -794,7 +1261,12 @@
    "width": 1126,
    "height": 1400,
    "thumbWidth": 386,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "figures",
+    "not-framed"
+   ]
   },
   {
    "id": "080",
@@ -804,7 +1276,11 @@
    "width": 1075,
    "height": 1400,
    "thumbWidth": 369,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "not-framed"
+   ]
   },
   {
    "id": "081",
@@ -814,7 +1290,12 @@
    "width": 1018,
    "height": 1400,
    "thumbWidth": 349,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "sepia",
+    "not-framed"
+   ]
   },
   {
    "id": "082",
@@ -824,7 +1305,13 @@
    "width": 1400,
    "height": 1015,
    "thumbWidth": 480,
-   "thumbHeight": 348
+   "thumbHeight": 348,
+   "tags": [
+    "animals",
+    "figures",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "083",
@@ -834,7 +1321,12 @@
    "width": 1400,
    "height": 1110,
    "thumbWidth": 480,
-   "thumbHeight": 380
+   "thumbHeight": 380,
+   "tags": [
+    "still-life",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "084",
@@ -844,7 +1336,13 @@
    "width": 1400,
    "height": 1391,
    "thumbWidth": 480,
-   "thumbHeight": 477
+   "thumbHeight": 477,
+   "tags": [
+    "flowers",
+    "warm",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "085",
@@ -854,7 +1352,13 @@
    "width": 1400,
    "height": 929,
    "thumbWidth": 480,
-   "thumbHeight": 319
+   "thumbHeight": 319,
+   "tags": [
+    "landscape",
+    "horses",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "086",
@@ -864,7 +1368,13 @@
    "width": 1400,
    "height": 1121,
    "thumbWidth": 480,
-   "thumbHeight": 384
+   "thumbHeight": 384,
+   "tags": [
+    "towns-architecture",
+    "golden",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "087",
@@ -874,7 +1384,13 @@
    "width": 1400,
    "height": 1049,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "landscape",
+    "horses",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "088",
@@ -884,7 +1400,11 @@
    "width": 1400,
    "height": 1049,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "sea-coast",
+    "not-framed"
+   ]
   },
   {
    "id": "089",
@@ -894,7 +1414,13 @@
    "width": 1400,
    "height": 1033,
    "thumbWidth": 480,
-   "thumbHeight": 354
+   "thumbHeight": 354,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "090",
@@ -904,7 +1430,13 @@
    "width": 1013,
    "height": 1400,
    "thumbWidth": 347,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "portraits",
+    "sepia",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "091",
@@ -914,7 +1446,13 @@
    "width": 1400,
    "height": 1044,
    "thumbWidth": 480,
-   "thumbHeight": 358
+   "thumbHeight": 358,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "autumn",
+    "not-framed"
+   ]
   },
   {
    "id": "092",
@@ -924,7 +1462,12 @@
    "width": 1381,
    "height": 1400,
    "thumbWidth": 474,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "horses",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "093",
@@ -934,7 +1477,12 @@
    "width": 1400,
    "height": 937,
    "thumbWidth": 480,
-   "thumbHeight": 321
+   "thumbHeight": 321,
+   "tags": [
+    "still-life",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "094",
@@ -944,7 +1492,13 @@
    "width": 941,
    "height": 1400,
    "thumbWidth": 323,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "portraits",
+    "sepia",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "095",
@@ -954,7 +1508,12 @@
    "width": 1400,
    "height": 931,
    "thumbWidth": 480,
-   "thumbHeight": 319
+   "thumbHeight": 319,
+   "tags": [
+    "still-life",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "096",
@@ -964,7 +1523,12 @@
    "width": 1400,
    "height": 1005,
    "thumbWidth": 480,
-   "thumbHeight": 345
+   "thumbHeight": 345,
+   "tags": [
+    "figures",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "097",
@@ -974,7 +1538,12 @@
    "width": 1400,
    "height": 1045,
    "thumbWidth": 480,
-   "thumbHeight": 358
+   "thumbHeight": 358,
+   "tags": [
+    "still-life",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "098",
@@ -984,7 +1553,14 @@
    "width": 1400,
    "height": 1054,
    "thumbWidth": 480,
-   "thumbHeight": 361
+   "thumbHeight": 361,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "animals",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "099",
@@ -994,7 +1570,13 @@
    "width": 1062,
    "height": 1400,
    "thumbWidth": 364,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "landscape",
+    "animals",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "100",
@@ -1004,7 +1586,14 @@
    "width": 1400,
    "height": 1052,
    "thumbWidth": 480,
-   "thumbHeight": 361
+   "thumbHeight": 361,
+   "tags": [
+    "landscape",
+    "sea-coast",
+    "green",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "101",
@@ -1014,7 +1603,12 @@
    "width": 1400,
    "height": 1047,
    "thumbWidth": 480,
-   "thumbHeight": 359
+   "thumbHeight": 359,
+   "tags": [
+    "boats-ports",
+    "towns-architecture",
+    "not-framed"
+   ]
   },
   {
    "id": "102",
@@ -1024,7 +1618,13 @@
    "width": 1400,
    "height": 1112,
    "thumbWidth": 480,
-   "thumbHeight": 381
+   "thumbHeight": 381,
+   "tags": [
+    "landscape",
+    "green",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "103",
@@ -1034,7 +1634,14 @@
    "width": 1400,
    "height": 1132,
    "thumbWidth": 480,
-   "thumbHeight": 388
+   "thumbHeight": 388,
+   "tags": [
+    "landscape",
+    "sea-coast",
+    "sepia",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "104",
@@ -1044,7 +1651,13 @@
    "width": 1400,
    "height": 1044,
    "thumbWidth": 480,
-   "thumbHeight": 358
+   "thumbHeight": 358,
+   "tags": [
+    "sea-coast",
+    "sepia",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "105",
@@ -1054,7 +1667,12 @@
    "width": 1400,
    "height": 1056,
    "thumbWidth": 480,
-   "thumbHeight": 362
+   "thumbHeight": 362,
+   "tags": [
+    "sea-coast",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "106",
@@ -1064,7 +1682,12 @@
    "width": 1400,
    "height": 1058,
    "thumbWidth": 480,
-   "thumbHeight": 363
+   "thumbHeight": 363,
+   "tags": [
+    "sea-coast",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "107",
@@ -1074,7 +1697,14 @@
    "width": 1400,
    "height": 1046,
    "thumbWidth": 480,
-   "thumbHeight": 359
+   "thumbHeight": 359,
+   "tags": [
+    "landscape",
+    "rivers-lakes",
+    "green",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "108",
@@ -1084,7 +1714,12 @@
    "width": 1400,
    "height": 1051,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "landscape",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "109",
@@ -1094,7 +1729,11 @@
    "width": 1039,
    "height": 1400,
    "thumbWidth": 356,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "still-life",
+    "not-framed"
+   ]
   },
   {
    "id": "110",
@@ -1104,7 +1743,11 @@
    "width": 1043,
    "height": 1400,
    "thumbWidth": 358,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "still-life",
+    "not-framed"
+   ]
   },
   {
    "id": "111",
@@ -1114,7 +1757,13 @@
    "width": 1057,
    "height": 1400,
    "thumbWidth": 363,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "landscape",
+    "green",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "112",
@@ -1124,7 +1773,13 @@
    "width": 1400,
    "height": 1042,
    "thumbWidth": 480,
-   "thumbHeight": 357
+   "thumbHeight": 357,
+   "tags": [
+    "landscape",
+    "green",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "113",
@@ -1134,7 +1789,13 @@
    "width": 1400,
    "height": 1038,
    "thumbWidth": 480,
-   "thumbHeight": 356
+   "thumbHeight": 356,
+   "tags": [
+    "landscape",
+    "green",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "114",
@@ -1144,7 +1805,13 @@
    "width": 1400,
    "height": 1053,
    "thumbWidth": 480,
-   "thumbHeight": 361
+   "thumbHeight": 361,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "115",
@@ -1154,7 +1821,12 @@
    "width": 1400,
    "height": 1047,
    "thumbWidth": 480,
-   "thumbHeight": 359
+   "thumbHeight": 359,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "not-framed"
+   ]
   },
   {
    "id": "116",
@@ -1164,7 +1836,14 @@
    "width": 1400,
    "height": 1047,
    "thumbWidth": 480,
-   "thumbHeight": 359
+   "thumbHeight": 359,
+   "tags": [
+    "landscape",
+    "mountains",
+    "towns-architecture",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "117",
@@ -1174,7 +1853,15 @@
    "width": 1400,
    "height": 1120,
    "thumbWidth": 480,
-   "thumbHeight": 384
+   "thumbHeight": 384,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "autumn",
+    "green",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "118",
@@ -1184,7 +1871,14 @@
    "width": 1400,
    "height": 1119,
    "thumbWidth": 480,
-   "thumbHeight": 384
+   "thumbHeight": 384,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "green",
+    "dark",
+    "not-framed"
+   ]
   },
   {
    "id": "119",
@@ -1194,7 +1888,12 @@
    "width": 1400,
    "height": 1115,
    "thumbWidth": 480,
-   "thumbHeight": 382
+   "thumbHeight": 382,
+   "tags": [
+    "still-life",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "120",
@@ -1204,7 +1903,12 @@
    "width": 1400,
    "height": 1159,
    "thumbWidth": 480,
-   "thumbHeight": 397
+   "thumbHeight": 397,
+   "tags": [
+    "still-life",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "121",
@@ -1214,7 +1918,14 @@
    "width": 1400,
    "height": 1123,
    "thumbWidth": 480,
-   "thumbHeight": 385
+   "thumbHeight": 385,
+   "tags": [
+    "trees-forest",
+    "rivers-lakes",
+    "green",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "122",
@@ -1224,7 +1935,13 @@
    "width": 1400,
    "height": 1122,
    "thumbWidth": 480,
-   "thumbHeight": 385
+   "thumbHeight": 385,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "123",
@@ -1234,7 +1951,12 @@
    "width": 1400,
    "height": 1119,
    "thumbWidth": 480,
-   "thumbHeight": 384
+   "thumbHeight": 384,
+   "tags": [
+    "still-life",
+    "green",
+    "not-framed"
+   ]
   },
   {
    "id": "124",
@@ -1244,7 +1966,13 @@
    "width": 1400,
    "height": 1042,
    "thumbWidth": 480,
-   "thumbHeight": 357
+   "thumbHeight": 357,
+   "tags": [
+    "still-life",
+    "blue",
+    "golden",
+    "not-framed"
+   ]
   },
   {
    "id": "125",
@@ -1254,7 +1982,13 @@
    "width": 1400,
    "height": 1114,
    "thumbWidth": 480,
-   "thumbHeight": 382
+   "thumbHeight": 382,
+   "tags": [
+    "still-life",
+    "golden",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "126",
@@ -1264,7 +1998,14 @@
    "width": 1280,
    "height": 960,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "autumn",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "127",
@@ -1274,7 +2015,12 @@
    "width": 1280,
    "height": 960,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "still-life",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "128",
@@ -1284,7 +2030,12 @@
    "width": 1280,
    "height": 960,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "still-life",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "129",
@@ -1294,7 +2045,12 @@
    "width": 1280,
    "height": 960,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "still-life",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "130",
@@ -1304,7 +2060,13 @@
    "width": 960,
    "height": 1280,
    "thumbWidth": 360,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "figures",
+    "blue",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "131",
@@ -1314,7 +2076,12 @@
    "width": 960,
    "height": 1280,
    "thumbWidth": 360,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "portraits",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "132",
@@ -1324,7 +2091,14 @@
    "width": 1280,
    "height": 960,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "landscape",
+    "mountains",
+    "rivers-lakes",
+    "blue",
+    "not-framed"
+   ]
   },
   {
    "id": "133",
@@ -1334,7 +2108,14 @@
    "width": 1280,
    "height": 960,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "landscape",
+    "rivers-lakes",
+    "figures",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "134",
@@ -1344,7 +2125,12 @@
    "width": 1280,
    "height": 960,
    "thumbWidth": 480,
-   "thumbHeight": 360
+   "thumbHeight": 360,
+   "tags": [
+    "still-life",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "135",
@@ -1354,7 +2140,12 @@
    "width": 948,
    "height": 1264,
    "thumbWidth": 360,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "figures",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "136",
@@ -1364,7 +2155,12 @@
    "width": 948,
    "height": 1264,
    "thumbWidth": 360,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "still-life",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "137",
@@ -1374,7 +2170,12 @@
    "width": 700,
    "height": 1035,
    "thumbWidth": 325,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "portraits",
+    "sepia",
+    "not-framed"
+   ]
   },
   {
    "id": "138",
@@ -1384,7 +2185,12 @@
    "width": 836,
    "height": 1220,
    "thumbWidth": 329,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "rivers-lakes",
+    "boats-ports",
+    "not-framed"
+   ]
   },
   {
    "id": "139",
@@ -1394,7 +2200,13 @@
    "width": 888,
    "height": 1172,
    "thumbWidth": 364,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "landscape",
+    "mountains",
+    "animals",
+    "not-framed"
+   ]
   },
   {
    "id": "140",
@@ -1404,7 +2216,13 @@
    "width": 1177,
    "height": 912,
    "thumbWidth": 480,
-   "thumbHeight": 372
+   "thumbHeight": 372,
+   "tags": [
+    "towns-architecture",
+    "sepia",
+    "warm",
+    "not-framed"
+   ]
   },
   {
    "id": "141",
@@ -1414,7 +2232,12 @@
    "width": 875,
    "height": 1145,
    "thumbWidth": 367,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "sepia",
+    "not-framed"
+   ]
   },
   {
    "id": "142",
@@ -1424,7 +2247,12 @@
    "width": 948,
    "height": 1264,
    "thumbWidth": 360,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "143",
@@ -1434,7 +2262,12 @@
    "width": 810,
    "height": 1160,
    "thumbWidth": 335,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "144",
@@ -1444,7 +2277,13 @@
    "width": 1199,
    "height": 812,
    "thumbWidth": 480,
-   "thumbHeight": 325
+   "thumbHeight": 325,
+   "tags": [
+    "mountains",
+    "boats-ports",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "145",
@@ -1454,7 +2293,11 @@
    "width": 1184,
    "height": 870,
    "thumbWidth": 480,
-   "thumbHeight": 353
+   "thumbHeight": 353,
+   "tags": [
+    "towns-architecture",
+    "not-framed"
+   ]
   },
   {
    "id": "146",
@@ -1464,7 +2307,14 @@
    "width": 1216,
    "height": 865,
    "thumbWidth": 480,
-   "thumbHeight": 341
+   "thumbHeight": 341,
+   "tags": [
+    "mountains",
+    "sea-coast",
+    "boats-ports",
+    "black-white",
+    "not-framed"
+   ]
   },
   {
    "id": "147",
@@ -1474,7 +2324,12 @@
    "width": 948,
    "height": 1264,
    "thumbWidth": 360,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "portraits",
+    "black-white",
+    "not-framed"
+   ]
   },
   {
    "id": "148",
@@ -1484,7 +2339,12 @@
    "width": 948,
    "height": 1264,
    "thumbWidth": 360,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "portraits",
+    "black-white",
+    "not-framed"
+   ]
   },
   {
    "id": "149",
@@ -1494,7 +2354,13 @@
    "width": 775,
    "height": 1120,
    "thumbWidth": 332,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "boats-ports",
+    "towns-architecture",
+    "bright",
+    "not-framed"
+   ]
   },
   {
    "id": "150",
@@ -1504,7 +2370,13 @@
    "width": 861,
    "height": 588,
    "thumbWidth": 480,
-   "thumbHeight": 328
+   "thumbHeight": 328,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "black-white",
+    "not-framed"
+   ]
   },
   {
    "id": "151",
@@ -1514,7 +2386,13 @@
    "width": 866,
    "height": 619,
    "thumbWidth": 480,
-   "thumbHeight": 343
+   "thumbHeight": 343,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "black-white",
+    "not-framed"
+   ]
   },
   {
    "id": "152",
@@ -1524,7 +2402,14 @@
    "width": 1106,
    "height": 769,
    "thumbWidth": 480,
-   "thumbHeight": 334
+   "thumbHeight": 334,
+   "tags": [
+    "landscape",
+    "trees-forest",
+    "rivers-lakes",
+    "black-white",
+    "not-framed"
+   ]
   },
   {
    "id": "153",
@@ -1534,7 +2419,13 @@
    "width": 1140,
    "height": 793,
    "thumbWidth": 480,
-   "thumbHeight": 334
+   "thumbHeight": 334,
+   "tags": [
+    "towns-architecture",
+    "figures",
+    "black-white",
+    "not-framed"
+   ]
   },
   {
    "id": "154",
@@ -1544,7 +2435,12 @@
    "width": 644,
    "height": 1023,
    "thumbWidth": 302,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "black-white",
+    "not-framed"
+   ]
   },
   {
    "id": "155",
@@ -1554,7 +2450,12 @@
    "width": 826,
    "height": 1074,
    "thumbWidth": 369,
-   "thumbHeight": 480
+   "thumbHeight": 480,
+   "tags": [
+    "towns-architecture",
+    "black-white",
+    "not-framed"
+   ]
   }
  ]
 }
