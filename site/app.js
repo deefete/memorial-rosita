@@ -163,10 +163,36 @@
     $("#lb-title").textContent = t("lightbox.title", { id: p.id });
     $("#lb-pos").textContent = t("lightbox.position", { i: pos + 1, n: view.length });
     $("#lb-full").href = p.full;
+    renderLightboxTags(p);
     [pos - 1, pos + 1].forEach((j) => {
       if (view[j] !== undefined) new Image().src = paintings[view[j]].medium;
     });
   }
+  // Read-only context for the painting; clicking a tag filters the gallery by it.
+  function renderLightboxTags(p) {
+    const box = $("#lb-tags");
+    box.textContent = "";
+    for (const l of layers) {
+      for (const tg of l.tags) {
+        if (!p.tags.includes(tg.code)) continue;
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = `chip ${l.code}`;
+        b.dataset.code = tg.code;
+        b.textContent = tg.description[lang] || tg.description.es;
+        box.append(b);
+      }
+    }
+  }
+  $("#lb-tags").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip");
+    if (!b) return;
+    active.add(b.dataset.code);
+    renderFilters(); updateView(); writeHash();
+    $("#filters").open = true;
+    dlg.close();
+    $("#filters").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
   function openLightbox(index) {
     pos = Math.max(0, view.indexOf(index));
     if (!dlg.open) dlg.showModal();
