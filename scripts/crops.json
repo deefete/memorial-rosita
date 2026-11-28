@@ -279,11 +279,11 @@
   "part": 1,
   "box": [
    9,
-   611,
+   642,
    875,
    1261
   ],
-  "manual": false
+  "manual": true
  },
  "152": {
   "source": "cuadros/photo_2026-11-23_19-42-10 (4).jpg",
