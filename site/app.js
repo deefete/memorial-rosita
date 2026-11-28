@@ -190,6 +190,7 @@
     active.add(b.dataset.code);
     renderFilters(); updateView(); writeHash();
     $("#filters").open = true;
+    keepOpen = true;
     dlg.close();
     $("#gallery-bar").scrollIntoView({ behavior: "smooth", block: "start" });
   });
@@ -219,8 +220,16 @@
   });
 
   // ---------- sticky bar: compact styling once it is pinned ----------
+  // Entering the gallery (bar becomes pinned) collapses an open filter panel to save room;
+  // the user can reopen it with a tap and it stays open until they scroll back above the gallery.
+  let wasStuck = false;
+  let keepOpen = false; // set when the panel was opened on purpose (tag clicked in lightbox)
   new IntersectionObserver(([e]) => {
-    $("#gallery-bar").classList.toggle("stuck", !e.isIntersecting && e.boundingClientRect.top < 0);
+    const stuck = !e.isIntersecting && e.boundingClientRect.top < 0;
+    $("#gallery-bar").classList.toggle("stuck", stuck);
+    if (stuck && !wasStuck && !keepOpen) $("#filters").open = false;
+    if (!stuck) keepOpen = false;
+    wasStuck = stuck;
   }).observe($("#bar-sentinel"));
 
   // ---------- init ----------
