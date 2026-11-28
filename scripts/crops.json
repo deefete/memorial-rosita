@@ -1,0 +1,332 @@
+{
+ "126": {
+  "source": "cuadros/photo_2026-11-23_19-39-53.jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   1280,
+   960
+  ],
+  "manual": false
+ },
+ "127": {
+  "source": "cuadros/photo_2026-11-23_19-39-53 (2).jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   1280,
+   960
+  ],
+  "manual": false
+ },
+ "128": {
+  "source": "cuadros/photo_2026-11-23_19-39-53 (3).jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   1280,
+   960
+  ],
+  "manual": false
+ },
+ "129": {
+  "source": "cuadros/photo_2026-11-23_19-39-54.jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   1280,
+   960
+  ],
+  "manual": false
+ },
+ "130": {
+  "source": "cuadros/photo_2026-11-23_19-39-54 (2).jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   960,
+   1280
+  ],
+  "manual": false
+ },
+ "131": {
+  "source": "cuadros/photo_2026-11-23_19-39-54 (3).jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   960,
+   1280
+  ],
+  "manual": false
+ },
+ "132": {
+  "source": "cuadros/photo_2026-11-23_19-39-54 (4).jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   1280,
+   960
+  ],
+  "manual": false
+ },
+ "133": {
+  "source": "cuadros/photo_2026-11-23_19-39-54 (5).jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   1280,
+   960
+  ],
+  "manual": false
+ },
+ "134": {
+  "source": "cuadros/photo_2026-11-23_19-39-55.jpg",
+  "part": null,
+  "box": [
+   0,
+   0,
+   1280,
+   960
+  ],
+  "manual": false
+ },
+ "135": {
+  "source": "cuadros/photo_2026-11-23_19-39-55 (2).jpg",
+  "part": null,
+  "box": [
+   6,
+   8,
+   954,
+   1272
+  ],
+  "manual": false
+ },
+ "136": {
+  "source": "cuadros/photo_2026-11-23_19-39-55 (3).jpg",
+  "part": null,
+  "box": [
+   6,
+   8,
+   954,
+   1272
+  ],
+  "manual": false
+ },
+ "137": {
+  "source": "cuadros/photo_2026-11-23_19-39-55 (4).jpg",
+  "part": null,
+  "box": [
+   90,
+   115,
+   790,
+   1150
+  ],
+  "manual": true
+ },
+ "138": {
+  "source": "cuadros/photo_2026-11-23_19-42-06.jpg",
+  "part": null,
+  "box": [
+   45,
+   20,
+   935,
+   1270
+  ],
+  "manual": true
+ },
+ "139": {
+  "source": "cuadros/photo_2026-11-23_19-42-07.jpg",
+  "part": null,
+  "box": [
+   10,
+   8,
+   950,
+   1180
+  ],
+  "manual": true
+ },
+ "140": {
+  "source": "cuadros/photo_2026-11-23_19-42-08.jpg",
+  "part": null,
+  "box": [
+   40,
+   25,
+   1245,
+   900
+  ],
+  "manual": true
+ },
+ "141": {
+  "source": "cuadros/photo_2026-11-23_19-42-08 (2).jpg",
+  "part": null,
+  "box": [
+   6,
+   97,
+   954,
+   1273
+  ],
+  "manual": false
+ },
+ "142": {
+  "source": "cuadros/photo_2026-11-23_19-42-08 (3).jpg",
+  "part": null,
+  "box": [
+   6,
+   8,
+   954,
+   1272
+  ],
+  "manual": false
+ },
+ "143": {
+  "source": "cuadros/photo_2026-11-23_19-42-08 (4).jpg",
+  "part": null,
+  "box": [
+   6,
+   8,
+   947,
+   1272
+  ],
+  "manual": false
+ },
+ "144": {
+  "source": "cuadros/photo_2026-11-23_19-42-09.jpg",
+  "part": null,
+  "box": [
+   43,
+   41,
+   1242,
+   853
+  ],
+  "manual": false
+ },
+ "145": {
+  "source": "cuadros/photo_2026-11-23_19-42-09 (2).jpg",
+  "part": null,
+  "box": [
+   38,
+   41,
+   1232,
+   898
+  ],
+  "manual": false
+ },
+ "146": {
+  "source": "cuadros/photo_2026-11-23_19-42-09 (3).jpg",
+  "part": null,
+  "box": [
+   36,
+   33,
+   1252,
+   898
+  ],
+  "manual": false
+ },
+ "147": {
+  "source": "cuadros/photo_2026-11-23_19-42-09 (4).jpg",
+  "part": null,
+  "box": [
+   6,
+   8,
+   954,
+   1272
+  ],
+  "manual": false
+ },
+ "148": {
+  "source": "cuadros/photo_2026-11-23_19-42-10.jpg",
+  "part": null,
+  "box": [
+   6,
+   8,
+   954,
+   1272
+  ],
+  "manual": false
+ },
+ "149": {
+  "source": "cuadros/photo_2026-11-23_19-42-10 (2).jpg",
+  "part": null,
+  "box": [
+   90,
+   75,
+   865,
+   1195
+  ],
+  "manual": true
+ },
+ "150": {
+  "source": "cuadros/photo_2026-11-23_19-42-10 (3).jpg",
+  "part": 0,
+  "box": [
+   5,
+   4,
+   866,
+   592
+  ],
+  "manual": false
+ },
+ "151": {
+  "source": "cuadros/photo_2026-11-23_19-42-10 (3).jpg",
+  "part": 1,
+  "box": [
+   9,
+   611,
+   875,
+   1261
+  ],
+  "manual": false
+ },
+ "152": {
+  "source": "cuadros/photo_2026-11-23_19-42-10 (4).jpg",
+  "part": null,
+  "box": [
+   73,
+   35,
+   1179,
+   804
+  ],
+  "manual": false
+ },
+ "153": {
+  "source": "cuadros/photo_2026-11-23_19-42-10 (5).jpg",
+  "part": null,
+  "box": [
+   51,
+   74,
+   1219,
+   888
+  ],
+  "manual": false
+ },
+ "154": {
+  "source": "cuadros/photo_2026-11-23_19-42-11.jpg",
+  "part": null,
+  "box": [
+   33,
+   48,
+   911,
+   1239
+  ],
+  "manual": false
+ },
+ "155": {
+  "source": "cuadros/photo_2026-11-23_19-42-11 (2).jpg",
+  "part": null,
+  "box": [
+   44,
+   61,
+   891,
+   1224
+  ],
+  "manual": false
+ }
+}
