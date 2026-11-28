@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rosita Criniti – Exposición virtual</title>
+  <meta name="description" content="">
+  <meta property="og:title" content="Rosita Criniti">
+  <meta property="og:image" content="images/portrait.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="lang" role="group" data-i18n-attr="aria-label:lang.label">
+      <button type="button" data-lang="es" lang="es">ES</button>
+      <button type="button" data-lang="en" lang="en">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <figure class="portrait">
+        <picture>
+          <source srcset="images/portrait.webp" type="image/webp">
+          <img src="images/portrait.jpg" width="736" height="1000" data-i18n-attr="alt:hero.portraitAlt" alt="">
+        </picture>
+      </figure>
+      <div class="intro">
+        <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+        <h1 data-i18n="hero.name"></h1>
+        <p class="dates" data-i18n="hero.dates"></p>
+        <div class="bio">
+          <p data-i18n="bio.p1"></p>
+          <p data-i18n="bio.p2"></p>
+          <p data-i18n="bio.p3"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-title">
+      <div class="gallery-head">
+        <h2 id="gallery-title" data-i18n="gallery.title"></h2>
+        <p class="count" id="count"></p>
+      </div>
+      <ul class="gallery" id="gallery"></ul>
+    </section>
+  </main>
+
+  <footer class="footer"><p data-i18n="footer.text"></p></footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <div class="lb-bar">
+      <span class="lb-title" id="lb-title"></span>
+      <span class="lb-pos" id="lb-pos"></span>
+      <a class="lb-full" id="lb-full" target="_blank" rel="noopener" data-i18n="lightbox.full"></a>
+      <button type="button" class="lb-close" id="lb-close" data-i18n-attr="aria-label:lightbox.close">×</button>
+    </div>
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" data-i18n-attr="aria-label:lightbox.prev">‹</button>
+    <img class="lb-img" id="lb-img" alt="">
+    <button type="button" class="lb-nav lb-next" id="lb-next" data-i18n-attr="aria-label:lightbox.next">›</button>
+  </dialog>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
