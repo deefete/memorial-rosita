@@ -22,8 +22,10 @@
     $('meta[name="description"]').content = t("meta.description");
     document.querySelectorAll("[data-i18n]").forEach((el) => (el.textContent = t(el.dataset.i18n)));
     document.querySelectorAll("[data-i18n-attr]").forEach((el) => {
-      const [attr, key] = el.dataset.i18nAttr.split(":");
-      el.setAttribute(attr, t(key));
+      el.dataset.i18nAttr.split(";").forEach((pair) => {
+        const [attr, key] = pair.split(":");
+        el.setAttribute(attr, t(key));
+      });
     });
     document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
     if (paintings.length) {
@@ -40,6 +42,23 @@
       applyLang();
     })
   );
+
+  // ---------- theme ----------
+  const root = document.documentElement;
+  const setTheme = (th, save) => {
+    root.dataset.theme = th;
+    const m = $('meta[name="theme-color"]');
+    if (m) m.content = th === "dark" ? "#17130f" : "#faf7f2";
+    if (save) { try { localStorage.setItem("theme", th); } catch {} }
+  };
+  $("#theme-toggle").addEventListener("click", () =>
+    setTheme(root.dataset.theme === "dark" ? "light" : "dark", true));
+  // follow the system while the user has not chosen explicitly
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+    let saved = null;
+    try { saved = localStorage.getItem("theme"); } catch {}
+    if (!saved) setTheme(e.matches ? "dark" : "light", false);
+  });
 
   // ---------- state ----------
   let paintings = [];

@@ -26,6 +26,7 @@ window.I18N = {
     "lightbox.full": "Abrir tamaño completo",
     "footer.text": "En memoria de Rosita. Hecho con cariño por su familia.",
     "lang.label": "Idioma",
+    "theme.toggle": "Cambiar entre tema claro y oscuro",
   },
   en: {
     "meta.title": "Rosita Criniti – Virtual exhibition",
@@ -53,5 +54,6 @@ window.I18N = {
     "lightbox.full": "Open full size",
     "footer.text": "In memory of Rosita. Made with love by her family.",
     "lang.label": "Language",
+    "theme.toggle": "Switch between light and dark theme",
   },
 };
