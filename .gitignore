@@ -1,0 +1,6 @@
+# originals: never pushed (711MB)
+src/
+__pycache__/
+*.pyc
+.venv/
+.scratch/
