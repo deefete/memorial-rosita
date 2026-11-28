@@ -1,0 +1,76 @@
+{
+  "_comment": "Tag vocabulary. code = internal id (lowercase, dash-separated). description = text shown on the page. hint = internal guidance for the labelling model/reviewer (not shown). Edit freely; paintings are tagged later by code.",
+  "layers": [
+    {
+      "code": "subject",
+      "title": { "es": "Tema", "en": "Subject" },
+      "multi": true,
+      "tags": [
+        { "code": "landscape",    "description": { "es": "Paisajes", "en": "Landscapes" },
+          "hint": "Open countryside, fields, hills, valleys, rural scenes without a dominant sea or town." },
+        { "code": "trees-forest", "description": { "es": "Árboles y bosques", "en": "Trees and woods" },
+          "hint": "Trees, tree-lined paths, woods or forest streams are the main motif." },
+        { "code": "mountains",    "description": { "es": "Montañas", "en": "Mountains" },
+          "hint": "Mountains or alpine scenery clearly visible." },
+        { "code": "sea-coast",    "description": { "es": "Mar y costa", "en": "Sea and coast" },
+          "hint": "Beaches, waves, rocky coast, open sea, lighthouses on the shore." },
+        { "code": "rivers-lakes", "description": { "es": "Ríos y lagos", "en": "Rivers and lakes" },
+          "hint": "A river, stream, pond or lake is a main element." },
+        { "code": "boats-ports",  "description": { "es": "Barcos y puertos", "en": "Boats and harbors" },
+          "hint": "Boats, sails, fishing villages or harbors." },
+        { "code": "towns-architecture", "description": { "es": "Pueblos, calles y arquitectura", "en": "Towns, streets and architecture" },
+          "hint": "Buildings, streets, villages, churches, doors and windows as main subject." },
+        { "code": "still-life",   "description": { "es": "Naturalezas muertas", "en": "Still lifes" },
+          "hint": "Arranged objects: jugs, kettles, fruit, bottles, garlic, drapery." },
+        { "code": "flowers",      "description": { "es": "Flores", "en": "Flowers" },
+          "hint": "Flowers or bouquets are the main subject (roses, sunflowers, daisies)." },
+        { "code": "horses",       "description": { "es": "Caballos", "en": "Horses" },
+          "hint": "One or more horses (portraits of heads, herds, grazing)." },
+        { "code": "animals",      "description": { "es": "Otros animales", "en": "Other animals" },
+          "hint": "Animals other than horses: donkeys, cows, camel, flamingos." },
+        { "code": "portraits",    "description": { "es": "Retratos y rostros", "en": "Portraits and faces" },
+          "hint": "A face or head-and-shoulders portrait is the main subject." },
+        { "code": "figures",      "description": { "es": "Figuras humanas", "en": "Human figures" },
+          "hint": "People as a subject but not a close portrait: seated child, woman at a window, couple, nude." },
+        { "code": "autumn",       "description": { "es": "Otoño", "en": "Autumn" },
+          "hint": "Autumn colours (yellow/orange foliage) are a defining feature." },
+        { "code": "sunset-sky",   "description": { "es": "Cielos y atardeceres", "en": "Skies and sunsets" },
+          "hint": "Dramatic sky, clouds, sunset or sunrise dominates the composition." }
+      ]
+    },
+    {
+      "code": "color",
+      "title": { "es": "Color", "en": "Color" },
+      "multi": true,
+      "tags": [
+        { "code": "black-white", "description": { "es": "Blanco y negro", "en": "Black and white" },
+          "hint": "Computed: almost no saturation (graphite, charcoal, ink)." },
+        { "code": "sepia",       "description": { "es": "Sepia y tierras", "en": "Sepia and earth tones" },
+          "hint": "Computed: low saturation, brown hue; monochrome-brown works." },
+        { "code": "green",       "description": { "es": "Dominan los verdes", "en": "Mostly green" },
+          "hint": "Computed: green hue dominates the painted area." },
+        { "code": "blue",        "description": { "es": "Dominan los azules", "en": "Mostly blue" },
+          "hint": "Computed: blue/cyan hue dominates." },
+        { "code": "golden",      "description": { "es": "Amarillos y dorados", "en": "Yellows and golds" },
+          "hint": "Computed: yellow/ochre hue dominates." },
+        { "code": "warm",        "description": { "es": "Tonos cálidos", "en": "Warm tones" },
+          "hint": "Computed: reds, oranges and pinks dominate." },
+        { "code": "bright",      "description": { "es": "Luminosos", "en": "Bright and airy" },
+          "hint": "Computed: high average lightness." },
+        { "code": "dark",        "description": { "es": "Sombríos", "en": "Dark and moody" },
+          "hint": "Computed: low average lightness." }
+      ]
+    },
+    {
+      "code": "presentation",
+      "title": { "es": "Presentación", "en": "Presentation" },
+      "multi": false,
+      "tags": [
+        { "code": "framed",     "description": { "es": "Enmarcado", "en": "Framed" },
+          "hint": "Photographed inside its frame (and usually mat)." },
+        { "code": "not-framed", "description": { "es": "Sin marco", "en": "Unframed" },
+          "hint": "Canvas, board or paper without frame." }
+      ]
+    }
+  ]
+}
