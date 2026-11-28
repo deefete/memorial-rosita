@@ -1,0 +1,882 @@
+{
+ "001": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "002": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "framed"
+ },
+ "003": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "004": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "005": {
+  "color": [
+   "blue"
+  ],
+  "presentation": "framed"
+ },
+ "006": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "007": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "008": {
+  "color": [
+   "bright"
+  ],
+  "presentation": "framed"
+ },
+ "009": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "010": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "framed"
+ },
+ "011": {
+  "color": [],
+  "presentation": "framed"
+ },
+ "012": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "013": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "014": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "015": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "016": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "017": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "018": {
+  "color": [
+   "bright"
+  ],
+  "presentation": "framed"
+ },
+ "019": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "020": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "021": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "022": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "023": {
+  "color": [],
+  "presentation": "framed"
+ },
+ "024": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "025": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "026": {
+  "color": [],
+  "presentation": "framed"
+ },
+ "027": {
+  "color": [
+   "warm",
+   "dark"
+  ],
+  "presentation": "framed"
+ },
+ "028": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "029": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "030": {
+  "color": [
+   "sepia"
+  ],
+  "presentation": "framed"
+ },
+ "031": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "032": {
+  "color": [],
+  "presentation": "framed"
+ },
+ "033": {
+  "color": [],
+  "presentation": "framed"
+ },
+ "034": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "035": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "036": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "037": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "038": {
+  "color": [
+   "blue"
+  ],
+  "presentation": "not-framed"
+ },
+ "039": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "040": {
+  "color": [
+   "blue",
+   "dark"
+  ],
+  "presentation": "not-framed"
+ },
+ "041": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "042": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "043": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "044": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "045": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "046": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "047": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "048": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "049": {
+  "color": [
+   "bright"
+  ],
+  "presentation": "not-framed"
+ },
+ "050": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "051": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "052": {
+  "color": [
+   "golden",
+   "dark"
+  ],
+  "presentation": "not-framed"
+ },
+ "053": {
+  "color": [
+   "bright"
+  ],
+  "presentation": "not-framed"
+ },
+ "054": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "055": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "056": {
+  "color": [
+   "warm",
+   "bright"
+  ],
+  "presentation": "not-framed"
+ },
+ "057": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "058": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "059": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "060": {
+  "color": [
+   "bright"
+  ],
+  "presentation": "not-framed"
+ },
+ "061": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "062": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "063": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "064": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "065": {
+  "color": [],
+  "presentation": "framed"
+ },
+ "066": {
+  "color": [
+   "green"
+  ],
+  "presentation": "framed"
+ },
+ "067": {
+  "color": [
+   "bright"
+  ],
+  "presentation": "framed"
+ },
+ "068": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "framed"
+ },
+ "069": {
+  "color": [
+   "warm",
+   "dark"
+  ],
+  "presentation": "framed"
+ },
+ "070": {
+  "color": [],
+  "presentation": "framed"
+ },
+ "071": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "072": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "073": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "074": {
+  "color": [
+   "green",
+   "dark"
+  ],
+  "presentation": "not-framed"
+ },
+ "075": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "076": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "077": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "078": {
+  "color": [
+   "dark"
+  ],
+  "presentation": "not-framed"
+ },
+ "079": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "080": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "081": {
+  "color": [
+   "sepia"
+  ],
+  "presentation": "not-framed"
+ },
+ "082": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "083": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "084": {
+  "color": [
+   "warm",
+   "bright"
+  ],
+  "presentation": "not-framed"
+ },
+ "085": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "086": {
+  "color": [
+   "golden",
+   "bright"
+  ],
+  "presentation": "not-framed"
+ },
+ "087": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "088": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "089": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "090": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "091": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "092": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "093": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "094": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "095": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "096": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "097": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "098": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "099": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "100": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "101": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "102": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "103": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "104": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "105": {
+  "color": [
+   "sepia"
+  ],
+  "presentation": "not-framed"
+ },
+ "106": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "107": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "108": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "109": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "110": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "111": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "112": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "113": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "114": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "115": {
+  "color": [],
+  "presentation": "not-framed"
+ },
+ "116": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "117": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "118": {
+  "color": [
+   "green",
+   "dark"
+  ],
+  "presentation": "not-framed"
+ },
+ "119": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "120": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "121": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "122": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "123": {
+  "color": [
+   "green"
+  ],
+  "presentation": "not-framed"
+ },
+ "124": {
+  "color": [
+   "golden"
+  ],
+  "presentation": "not-framed"
+ },
+ "125": {
+  "color": [
+   "golden",
+   "bright"
+  ],
+  "presentation": "not-framed"
+ },
+ "126": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "127": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "128": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "129": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "130": {
+  "color": [
+   "blue",
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "131": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "132": {
+  "color": [
+   "blue"
+  ],
+  "presentation": "not-framed"
+ },
+ "133": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "134": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "135": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "136": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "137": {
+  "color": [
+   "sepia"
+  ],
+  "presentation": "not-framed"
+ },
+ "138": {
+  "color": [
+   "sepia"
+  ],
+  "presentation": "not-framed"
+ },
+ "139": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "140": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "141": {
+  "color": [
+   "sepia"
+  ],
+  "presentation": "not-framed"
+ },
+ "142": {
+  "color": [
+   "warm",
+   "bright"
+  ],
+  "presentation": "not-framed"
+ },
+ "143": {
+  "color": [
+   "sepia"
+  ],
+  "presentation": "not-framed"
+ },
+ "144": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "145": {
+  "color": [
+   "sepia"
+  ],
+  "presentation": "not-framed"
+ },
+ "146": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "147": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "148": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "149": {
+  "color": [
+   "warm"
+  ],
+  "presentation": "not-framed"
+ },
+ "150": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "151": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "152": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "153": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "154": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ },
+ "155": {
+  "color": [
+   "black-white"
+  ],
+  "presentation": "not-framed"
+ }
+}
