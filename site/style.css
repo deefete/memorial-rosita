@@ -39,7 +39,7 @@ img { display: block; max-width: 100%; }
 .eyebrow { margin: 6px 0 4px; font: .78rem/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
 h1 { margin: 0; font-weight: 400; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.15; }
 .dates { margin: 8px 0 28px; color: var(--muted); font-style: italic; }
-.bio p { margin: 0 0 1.1em; font-size: 1.08rem; max-width: 60ch; }
+.bio p { margin: 0 0 1.1em; font-size: 1.08rem; max-width: 60ch; text-align: justify; text-wrap: pretty; }
 .bio p:first-child::first-letter { font-size: 2.6em; float: left; line-height: .9; padding: 4px 8px 0 0; color: var(--accent); }
 
 /* gallery */
@@ -143,6 +143,7 @@ h1 { margin: 0; font-weight: 400; font-size: clamp(2rem, 4.5vw, 3rem); line-heig
   .lb-img { max-height: calc(100dvh - 150px); }
   .lb-tags { padding: 8px 10px 12px; }
   .filter-layer h3 { width: 100%; }
+  .bio p { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 6 3 3; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
