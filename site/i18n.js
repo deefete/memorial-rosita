@@ -2,7 +2,7 @@
 window.I18N = {
   es: {
     "meta.title": "Rosita Criniti – Exposición virtual",
-    "meta.description": "Exposición virtual en homenaje a la vida y obra de Rosa Blanca Criniti Hernández (1945 – 2026).",
+    "meta.description": "Exposición virtual en homenaje a la obra de Rosa Blanca Criniti Hernández (1945 – 2026).",
     "hero.eyebrow": "Exposición virtual",
     "hero.name": "Rosa Blanca Criniti Hernández",
     "hero.dates": "Montevideo, Uruguay · 23 de febrero de 1945 – 18 de abril de 2026",
@@ -29,7 +29,7 @@ window.I18N = {
   },
   en: {
     "meta.title": "Rosita Criniti – Virtual exhibition",
-    "meta.description": "A virtual exhibition honoring the life and work of Rosa Blanca Criniti Hernández (1945 – 2026).",
+    "meta.description": "A virtual exhibition honoring the work of Rosa Blanca Criniti Hernández (1945 – 2026).",
     "hero.eyebrow": "Virtual exhibition",
     "hero.name": "Rosa Blanca Criniti Hernández",
     "hero.dates": "Montevideo, Uruguay · February 23, 1945 – April 18, 2026",
