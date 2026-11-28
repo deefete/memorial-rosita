@@ -70,9 +70,16 @@ img { display: block; max-width: 100%; }
 /* hero */
 .hero {
   max-width: 1000px; margin: 0 auto; padding: 28px 20px 56px;
-  display: grid; grid-template-columns: minmax(200px, 320px) 1fr; gap: 48px; align-items: start;
+  display: grid; grid-template-columns: minmax(200px, 320px) 1fr; grid-template-rows: auto 1fr;
+  grid-template-areas: "portrait title" "portrait bio";
+  column-gap: 48px; row-gap: 0; align-items: start;
 }
-.portrait { margin: 0; }
+/* .intro only groups the text; its children are placed on the hero grid so the portrait
+   can sit between the title block and the paragraphs on narrow portrait screens */
+.intro { display: contents; }
+.portrait { margin: 0; grid-area: portrait; }
+.titleblock { grid-area: title; }
+.bio { grid-area: bio; }
 .portrait img {
   width: 100%; height: auto; border-radius: 3px;
   box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 14px 40px -12px var(--shadow);
@@ -189,8 +196,6 @@ h1 { margin: 0; font-weight: 400; font-size: clamp(2rem, 4.5vw, 3rem); line-heig
 
 @media (max-width: 760px) {
   :root { --row-h: 150px; --gap: 6px; }
-  .hero { grid-template-columns: 1fr; gap: 28px; padding-bottom: 40px; }
-  .portrait { max-width: 280px; margin: 0 auto; }
   .lightbox[open] { grid-template-columns: 40px 1fr 40px; }
   .lb-nav { font-size: 2.2rem; padding: 4px; }
   .lb-full { display: none; }
@@ -198,6 +203,16 @@ h1 { margin: 0; font-weight: 400; font-size: clamp(2rem, 4.5vw, 3rem); line-heig
   .lb-tags { padding: 8px 10px 12px; }
   .filter-layer h3 { width: 100%; }
   .bio p { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 6 3 3; }
+}
+/* phones held upright: title, then portrait, then text. Landscape phones and desktops keep
+   the portrait beside the text. */
+@media (max-width: 760px) and (orientation: portrait) {
+  .hero {
+    grid-template-columns: 1fr; grid-template-rows: auto;
+    grid-template-areas: "title" "portrait" "bio"; row-gap: 24px; padding-bottom: 40px;
+  }
+  .portrait { max-width: 280px; width: 100%; justify-self: center; }
+  .dates { margin-bottom: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
