@@ -191,7 +191,7 @@
     renderFilters(); updateView(); writeHash();
     $("#filters").open = true;
     dlg.close();
-    $("#filters").scrollIntoView({ behavior: "smooth", block: "start" });
+    $("#gallery-bar").scrollIntoView({ behavior: "smooth", block: "start" });
   });
   function openLightbox(index) {
     pos = Math.max(0, view.indexOf(index));
@@ -217,6 +217,11 @@
     const dx = e.changedTouches[0].clientX - sx; sx = null;
     if (Math.abs(dx) > 50) go(dx > 0 ? -1 : 1);
   });
+
+  // ---------- sticky bar: compact styling once it is pinned ----------
+  new IntersectionObserver(([e]) => {
+    $("#gallery-bar").classList.toggle("stuck", !e.isIntersecting && e.boundingClientRect.top < 0);
+  }).observe($("#bar-sentinel"));
 
   // ---------- init ----------
   applyLang();
