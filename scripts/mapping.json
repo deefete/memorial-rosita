@@ -1,0 +1,780 @@
+{
+ "portrait": "photo_2026-11-23_19-36-19.jpg",
+ "paintings": [
+  {
+   "id": "001",
+   "source": "cuadros/Rosita-1.jpg",
+   "part": null
+  },
+  {
+   "id": "002",
+   "source": "cuadros/Rosita-2.jpg",
+   "part": null
+  },
+  {
+   "id": "003",
+   "source": "cuadros/Rosita-3.jpg",
+   "part": null
+  },
+  {
+   "id": "004",
+   "source": "cuadros/Rosita-4.jpg",
+   "part": null
+  },
+  {
+   "id": "005",
+   "source": "cuadros/Rosita-5.jpg",
+   "part": null
+  },
+  {
+   "id": "006",
+   "source": "cuadros/Rosita-6.jpg",
+   "part": null
+  },
+  {
+   "id": "007",
+   "source": "cuadros/Rosita-7.jpg",
+   "part": null
+  },
+  {
+   "id": "008",
+   "source": "cuadros/Rosita-8.jpg",
+   "part": null
+  },
+  {
+   "id": "009",
+   "source": "cuadros/Rosita-9.jpg",
+   "part": null
+  },
+  {
+   "id": "010",
+   "source": "cuadros/Rosita-10.jpg",
+   "part": null
+  },
+  {
+   "id": "011",
+   "source": "cuadros/Rosita-11.jpg",
+   "part": null
+  },
+  {
+   "id": "012",
+   "source": "cuadros/Rosita-12.jpg",
+   "part": null
+  },
+  {
+   "id": "013",
+   "source": "cuadros/Rosita-13.jpg",
+   "part": null
+  },
+  {
+   "id": "014",
+   "source": "cuadros/Rosita-14.jpg",
+   "part": null
+  },
+  {
+   "id": "015",
+   "source": "cuadros/Rosita-15.jpg",
+   "part": null
+  },
+  {
+   "id": "016",
+   "source": "cuadros/Rosita-16.jpg",
+   "part": null
+  },
+  {
+   "id": "017",
+   "source": "cuadros/Rosita-17.jpg",
+   "part": null
+  },
+  {
+   "id": "018",
+   "source": "cuadros/Rosita-18.jpg",
+   "part": null
+  },
+  {
+   "id": "019",
+   "source": "cuadros/Rosita-19.jpg",
+   "part": null
+  },
+  {
+   "id": "020",
+   "source": "cuadros/Rosita-20.jpg",
+   "part": null
+  },
+  {
+   "id": "021",
+   "source": "cuadros/Rosita-21.jpg",
+   "part": null
+  },
+  {
+   "id": "022",
+   "source": "cuadros/Rosita-22.jpg",
+   "part": null
+  },
+  {
+   "id": "023",
+   "source": "cuadros/Rosita-23.jpg",
+   "part": null
+  },
+  {
+   "id": "024",
+   "source": "cuadros/Rosita-24.jpg",
+   "part": null
+  },
+  {
+   "id": "025",
+   "source": "cuadros/Rosita-25.jpg",
+   "part": null
+  },
+  {
+   "id": "026",
+   "source": "cuadros/Rosita-26.jpg",
+   "part": null
+  },
+  {
+   "id": "027",
+   "source": "cuadros/Rosita-27.jpg",
+   "part": null
+  },
+  {
+   "id": "028",
+   "source": "cuadros/Rosita-28.jpg",
+   "part": null
+  },
+  {
+   "id": "029",
+   "source": "cuadros/Rosita-29.jpg",
+   "part": null
+  },
+  {
+   "id": "030",
+   "source": "cuadros/Rosita-30.jpg",
+   "part": null
+  },
+  {
+   "id": "031",
+   "source": "cuadros/Rosita-31.jpg",
+   "part": null
+  },
+  {
+   "id": "032",
+   "source": "cuadros/Rosita-32.jpg",
+   "part": null
+  },
+  {
+   "id": "033",
+   "source": "cuadros/Rosita-33.jpg",
+   "part": null
+  },
+  {
+   "id": "034",
+   "source": "cuadros/Rosita-34.jpg",
+   "part": null
+  },
+  {
+   "id": "035",
+   "source": "cuadros/Rosita-35.jpg",
+   "part": null
+  },
+  {
+   "id": "036",
+   "source": "cuadros/Rosita-36.jpg",
+   "part": null
+  },
+  {
+   "id": "037",
+   "source": "cuadros/Rosita-37.jpg",
+   "part": null
+  },
+  {
+   "id": "038",
+   "source": "cuadros/Rosita-38.jpg",
+   "part": null
+  },
+  {
+   "id": "039",
+   "source": "cuadros/Rosita-39.jpg",
+   "part": null
+  },
+  {
+   "id": "040",
+   "source": "cuadros/Rosita-40.jpg",
+   "part": null
+  },
+  {
+   "id": "041",
+   "source": "cuadros/Rosita-41.jpg",
+   "part": null
+  },
+  {
+   "id": "042",
+   "source": "cuadros/Rosita-42.jpg",
+   "part": null
+  },
+  {
+   "id": "043",
+   "source": "cuadros/Rosita-43.jpg",
+   "part": null
+  },
+  {
+   "id": "044",
+   "source": "cuadros/Rosita-44.jpg",
+   "part": null
+  },
+  {
+   "id": "045",
+   "source": "cuadros/Rosita-45.jpg",
+   "part": null
+  },
+  {
+   "id": "046",
+   "source": "cuadros/Rosita-46.jpg",
+   "part": null
+  },
+  {
+   "id": "047",
+   "source": "cuadros/Rosita-47.jpg",
+   "part": null
+  },
+  {
+   "id": "048",
+   "source": "cuadros/Rosita-48.jpg",
+   "part": null
+  },
+  {
+   "id": "049",
+   "source": "cuadros/Rosita-49.jpg",
+   "part": null
+  },
+  {
+   "id": "050",
+   "source": "cuadros/Rosita-50.jpg",
+   "part": null
+  },
+  {
+   "id": "051",
+   "source": "cuadros/Rosita-51.jpg",
+   "part": null
+  },
+  {
+   "id": "052",
+   "source": "cuadros/Rosita-52.jpg",
+   "part": null
+  },
+  {
+   "id": "053",
+   "source": "cuadros/Rosita-53.jpg",
+   "part": null
+  },
+  {
+   "id": "054",
+   "source": "cuadros/Rosita-54.jpg",
+   "part": null
+  },
+  {
+   "id": "055",
+   "source": "cuadros/Rosita-55.jpg",
+   "part": null
+  },
+  {
+   "id": "056",
+   "source": "cuadros/Rosita-56.jpg",
+   "part": null
+  },
+  {
+   "id": "057",
+   "source": "cuadros/Rosita-57.jpg",
+   "part": null
+  },
+  {
+   "id": "058",
+   "source": "cuadros/Rosita-58.jpg",
+   "part": null
+  },
+  {
+   "id": "059",
+   "source": "cuadros/Rosita-59.jpg",
+   "part": null
+  },
+  {
+   "id": "060",
+   "source": "cuadros/Rosita-60.jpg",
+   "part": null
+  },
+  {
+   "id": "061",
+   "source": "cuadros/Rosita-61.jpg",
+   "part": null
+  },
+  {
+   "id": "062",
+   "source": "cuadros/Rosita-62.jpg",
+   "part": null
+  },
+  {
+   "id": "063",
+   "source": "cuadros/Rosita-63.jpg",
+   "part": null
+  },
+  {
+   "id": "064",
+   "source": "cuadros/Rosita-64.jpg",
+   "part": null
+  },
+  {
+   "id": "065",
+   "source": "cuadros/Rosita-65.jpg",
+   "part": null
+  },
+  {
+   "id": "066",
+   "source": "cuadros/Rosita-66.jpg",
+   "part": null
+  },
+  {
+   "id": "067",
+   "source": "cuadros/Rosita-67.jpg",
+   "part": null
+  },
+  {
+   "id": "068",
+   "source": "cuadros/Rosita-68.jpg",
+   "part": null
+  },
+  {
+   "id": "069",
+   "source": "cuadros/Rosita-69.jpg",
+   "part": null
+  },
+  {
+   "id": "070",
+   "source": "cuadros/Rosita-70.jpg",
+   "part": null
+  },
+  {
+   "id": "071",
+   "source": "cuadros/Rosita-71.jpg",
+   "part": null
+  },
+  {
+   "id": "072",
+   "source": "cuadros/Rosita-72.jpg",
+   "part": null
+  },
+  {
+   "id": "073",
+   "source": "cuadros/Rosita-73.jpg",
+   "part": null
+  },
+  {
+   "id": "074",
+   "source": "cuadros/Rosita-74.jpg",
+   "part": null
+  },
+  {
+   "id": "075",
+   "source": "cuadros/Rosita-75.jpg",
+   "part": null
+  },
+  {
+   "id": "076",
+   "source": "cuadros/Rosita-76.jpg",
+   "part": null
+  },
+  {
+   "id": "077",
+   "source": "cuadros/Rosita-77.jpg",
+   "part": null
+  },
+  {
+   "id": "078",
+   "source": "cuadros/Rosita-78.jpg",
+   "part": null
+  },
+  {
+   "id": "079",
+   "source": "cuadros/Rosita-79.jpg",
+   "part": null
+  },
+  {
+   "id": "080",
+   "source": "cuadros/Rosita-80.jpg",
+   "part": null
+  },
+  {
+   "id": "081",
+   "source": "cuadros/Rosita-81.jpg",
+   "part": null
+  },
+  {
+   "id": "082",
+   "source": "cuadros/Rosita-82.jpg",
+   "part": null
+  },
+  {
+   "id": "083",
+   "source": "cuadros/Rosita-83.jpg",
+   "part": null
+  },
+  {
+   "id": "084",
+   "source": "cuadros/Rosita-84.jpg",
+   "part": null
+  },
+  {
+   "id": "085",
+   "source": "cuadros/Rosita-85.jpg",
+   "part": null
+  },
+  {
+   "id": "086",
+   "source": "cuadros/Rosita-86.jpg",
+   "part": null
+  },
+  {
+   "id": "087",
+   "source": "cuadros/Rosita-87.jpg",
+   "part": null
+  },
+  {
+   "id": "088",
+   "source": "cuadros/Rosita-88.jpg",
+   "part": null
+  },
+  {
+   "id": "089",
+   "source": "cuadros/Rosita-89.jpg",
+   "part": null
+  },
+  {
+   "id": "090",
+   "source": "cuadros/Rosita-90.jpg",
+   "part": null
+  },
+  {
+   "id": "091",
+   "source": "cuadros/Rosita-91.jpg",
+   "part": null
+  },
+  {
+   "id": "092",
+   "source": "cuadros/Rosita-92.jpg",
+   "part": null
+  },
+  {
+   "id": "093",
+   "source": "cuadros/Rosita-93.jpg",
+   "part": null
+  },
+  {
+   "id": "094",
+   "source": "cuadros/Rosita-94.jpg",
+   "part": null
+  },
+  {
+   "id": "095",
+   "source": "cuadros/Rosita-95.jpg",
+   "part": null
+  },
+  {
+   "id": "096",
+   "source": "cuadros/Rosita-96.jpg",
+   "part": null
+  },
+  {
+   "id": "097",
+   "source": "cuadros/Rosita-97.jpg",
+   "part": null
+  },
+  {
+   "id": "098",
+   "source": "cuadros/Rosita-98.jpg",
+   "part": null
+  },
+  {
+   "id": "099",
+   "source": "cuadros/Rosita-99.jpg",
+   "part": null
+  },
+  {
+   "id": "100",
+   "source": "cuadros/Rosita-100.jpg",
+   "part": null
+  },
+  {
+   "id": "101",
+   "source": "cuadros/Rosita-101.jpg",
+   "part": null
+  },
+  {
+   "id": "102",
+   "source": "cuadros/Rosita-102.jpg",
+   "part": null
+  },
+  {
+   "id": "103",
+   "source": "cuadros/Rosita-103.jpg",
+   "part": null
+  },
+  {
+   "id": "104",
+   "source": "cuadros/Rosita-104.jpg",
+   "part": null
+  },
+  {
+   "id": "105",
+   "source": "cuadros/Rosita-105.jpg",
+   "part": null
+  },
+  {
+   "id": "106",
+   "source": "cuadros/Rosita-106.jpg",
+   "part": null
+  },
+  {
+   "id": "107",
+   "source": "cuadros/Rosita-107.jpg",
+   "part": null
+  },
+  {
+   "id": "108",
+   "source": "cuadros/Rosita-108.jpg",
+   "part": null
+  },
+  {
+   "id": "109",
+   "source": "cuadros/Rosita-109.jpg",
+   "part": null
+  },
+  {
+   "id": "110",
+   "source": "cuadros/Rosita-110.jpg",
+   "part": null
+  },
+  {
+   "id": "111",
+   "source": "cuadros/Rosita-111.jpg",
+   "part": null
+  },
+  {
+   "id": "112",
+   "source": "cuadros/Rosita-112.jpg",
+   "part": null
+  },
+  {
+   "id": "113",
+   "source": "cuadros/Rosita-113.jpg",
+   "part": null
+  },
+  {
+   "id": "114",
+   "source": "cuadros/Rosita-114.jpg",
+   "part": null
+  },
+  {
+   "id": "115",
+   "source": "cuadros/Rosita-115.jpg",
+   "part": null
+  },
+  {
+   "id": "116",
+   "source": "cuadros/Rosita-116.jpg",
+   "part": null
+  },
+  {
+   "id": "117",
+   "source": "cuadros/Rosita-117.jpg",
+   "part": null
+  },
+  {
+   "id": "118",
+   "source": "cuadros/Rosita-118.jpg",
+   "part": null
+  },
+  {
+   "id": "119",
+   "source": "cuadros/Rosita-119.jpg",
+   "part": null
+  },
+  {
+   "id": "120",
+   "source": "cuadros/Rosita-120.jpg",
+   "part": null
+  },
+  {
+   "id": "121",
+   "source": "cuadros/Rosita-121.jpg",
+   "part": null
+  },
+  {
+   "id": "122",
+   "source": "cuadros/Rosita-122.jpg",
+   "part": null
+  },
+  {
+   "id": "123",
+   "source": "cuadros/Rosita-123.jpg",
+   "part": null
+  },
+  {
+   "id": "124",
+   "source": "cuadros/Rosita-124.jpg",
+   "part": null
+  },
+  {
+   "id": "125",
+   "source": "cuadros/Rosita-125.jpg",
+   "part": null
+  },
+  {
+   "id": "126",
+   "source": "cuadros/photo_2026-11-23_19-39-53.jpg",
+   "part": null
+  },
+  {
+   "id": "127",
+   "source": "cuadros/photo_2026-11-23_19-39-53 (2).jpg",
+   "part": null
+  },
+  {
+   "id": "128",
+   "source": "cuadros/photo_2026-11-23_19-39-53 (3).jpg",
+   "part": null
+  },
+  {
+   "id": "129",
+   "source": "cuadros/photo_2026-11-23_19-39-54.jpg",
+   "part": null
+  },
+  {
+   "id": "130",
+   "source": "cuadros/photo_2026-11-23_19-39-54 (2).jpg",
+   "part": null
+  },
+  {
+   "id": "131",
+   "source": "cuadros/photo_2026-11-23_19-39-54 (3).jpg",
+   "part": null
+  },
+  {
+   "id": "132",
+   "source": "cuadros/photo_2026-11-23_19-39-54 (4).jpg",
+   "part": null
+  },
+  {
+   "id": "133",
+   "source": "cuadros/photo_2026-11-23_19-39-54 (5).jpg",
+   "part": null
+  },
+  {
+   "id": "134",
+   "source": "cuadros/photo_2026-11-23_19-39-55.jpg",
+   "part": null
+  },
+  {
+   "id": "135",
+   "source": "cuadros/photo_2026-11-23_19-39-55 (2).jpg",
+   "part": null
+  },
+  {
+   "id": "136",
+   "source": "cuadros/photo_2026-11-23_19-39-55 (3).jpg",
+   "part": null
+  },
+  {
+   "id": "137",
+   "source": "cuadros/photo_2026-11-23_19-39-55 (4).jpg",
+   "part": null
+  },
+  {
+   "id": "138",
+   "source": "cuadros/photo_2026-11-23_19-42-06.jpg",
+   "part": null
+  },
+  {
+   "id": "139",
+   "source": "cuadros/photo_2026-11-23_19-42-07.jpg",
+   "part": null
+  },
+  {
+   "id": "140",
+   "source": "cuadros/photo_2026-11-23_19-42-08.jpg",
+   "part": null
+  },
+  {
+   "id": "141",
+   "source": "cuadros/photo_2026-11-23_19-42-08 (2).jpg",
+   "part": null
+  },
+  {
+   "id": "142",
+   "source": "cuadros/photo_2026-11-23_19-42-08 (3).jpg",
+   "part": null
+  },
+  {
+   "id": "143",
+   "source": "cuadros/photo_2026-11-23_19-42-08 (4).jpg",
+   "part": null
+  },
+  {
+   "id": "144",
+   "source": "cuadros/photo_2026-11-23_19-42-09.jpg",
+   "part": null
+  },
+  {
+   "id": "145",
+   "source": "cuadros/photo_2026-11-23_19-42-09 (2).jpg",
+   "part": null
+  },
+  {
+   "id": "146",
+   "source": "cuadros/photo_2026-11-23_19-42-09 (3).jpg",
+   "part": null
+  },
+  {
+   "id": "147",
+   "source": "cuadros/photo_2026-11-23_19-42-09 (4).jpg",
+   "part": null
+  },
+  {
+   "id": "148",
+   "source": "cuadros/photo_2026-11-23_19-42-10.jpg",
+   "part": null
+  },
+  {
+   "id": "149",
+   "source": "cuadros/photo_2026-11-23_19-42-10 (2).jpg",
+   "part": null
+  },
+  {
+   "id": "150",
+   "source": "cuadros/photo_2026-11-23_19-42-10 (3).jpg",
+   "part": 0
+  },
+  {
+   "id": "151",
+   "source": "cuadros/photo_2026-11-23_19-42-10 (3).jpg",
+   "part": 1
+  },
+  {
+   "id": "152",
+   "source": "cuadros/photo_2026-11-23_19-42-10 (4).jpg",
+   "part": null
+  },
+  {
+   "id": "153",
+   "source": "cuadros/photo_2026-11-23_19-42-10 (5).jpg",
+   "part": null
+  },
+  {
+   "id": "154",
+   "source": "cuadros/photo_2026-11-23_19-42-11.jpg",
+   "part": null
+  },
+  {
+   "id": "155",
+   "source": "cuadros/photo_2026-11-23_19-42-11 (2).jpg",
+   "part": null
+  }
+ ]
+}
